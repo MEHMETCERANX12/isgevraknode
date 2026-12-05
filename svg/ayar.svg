@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="sliders-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="#fff"/>
+      <circle cx="7.712838" cy="3.902027" r="2.477027" fill="#000"/>
+      <circle cx="16.287162" cy="12" r="2.477027" fill="#000"/>
+      <circle cx="9.459459" cy="20.097973" r="2.477027" fill="#000"/>
+    </mask>
+  </defs>
+  <g stroke="#fff" stroke-width="1.778378" stroke-linecap="round" mask="url(#sliders-mask)">
+    <line x1="1.139189" y1="3.902027" x2="22.860811" y2="3.902027"/>
+    <line x1="1.139189" y1="12" x2="22.860811" y2="12"/>
+    <line x1="1.139189" y1="20.097973" x2="22.860811" y2="20.097973"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-width="1.778378">
+    <circle cx="7.712838" cy="3.902027" r="2.762838"/>
+    <circle cx="16.287162" cy="12" r="2.762838"/>
+    <circle cx="9.459459" cy="20.097973" r="2.762838"/>
+  </g>
+</svg>

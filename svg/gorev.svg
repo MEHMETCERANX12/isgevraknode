@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <defs>
+    <mask id="avatar-mask" maskUnits="userSpaceOnUse" x="2.5" y="7" width="8" height="13">
+      <rect x="2.5" y="7" width="8" height="13" fill="white"/>
+      <circle cx="6.5" cy="11.2" r="1.53" fill="black"/>
+      <path d="M3.67 17.8 C3.67 15.3 4.83 14 6.5 14 S9.33 15.3 9.33 17.8 Z" fill="black"/>
+    </mask>
+  </defs>
+  <rect x="0.683" y="1.65" width="22.634" height="21.667" rx="2.33" stroke="white" stroke-width="0.866" stroke-linejoin="round"/>
+  <rect x="10.07" y="0.25" width="3.86" height="2.33" rx="0.2" fill="white"/>
+  <path d="M8.5 4.25H15.5" stroke="white" stroke-width="0.8" stroke-linecap="round"/>
+  <rect x="2.67" y="7.6" width="7.66" height="12.2" rx="1.93" fill="white" mask="url(#avatar-mask)"/>
+  <g stroke="white" stroke-width="0.8" stroke-linecap="round">
+    <path d="M12.67 8.6H14.83 M12.67 11.4H20.5 M12.67 14.2H20.5 M12.67 17H20.5 M12.67 19.8H20.5"/>
+  </g>
+</svg>
