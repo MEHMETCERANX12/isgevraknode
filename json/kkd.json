@@ -1,632 +1,474 @@
 [
   {
-    "tur": "Baret",
+    "t": "Baret",
     "k": "Endüstriyel Baret",
-    "s": "TS EN 397",
-    "aciklama": "İnşaat ve endüstriyel çalışma alanlarında başı düşen cisimlerin darbelerine ve delinme risklerine karşı korur.",
+    "s": "100",
+    "a": "İnşaat ve endüstriyel çalışma alanlarında başı düşen cisimlerin darbelerine ve delinme risklerine karşı korur.",
     "i": "a0",
-    "sira": "100",
-    "l": "https://www.yildirimlargiyim.com.tr/essafe-vidali-baret-ce-en-397-mavi-standart",
-    "": "100"
+    "l": "https://www.yildirimlargiyim.com.tr/essafe-vidali-baret-ce-en-397-mavi-standart"
   },
   {
-    "tur": "Baret",
-    "k": "Darbe Kepi",
-    "s": "TS EN 812",
-    "aciklama": "Başın sabit ve sert cisimlere çarpabileceği çalışma alanlarında hafif darbelere karşı koruma sağlar ancak düşen cisimlere karşı baret yerine kullanılmaz.",
+    "t": "Baret",
+    "k": "Kep",
+    "s": "101",
+    "a": "Başın sabit ve sert cisimlere çarpabileceği çalışma alanlarında hafif darbelere karşı koruma sağlar ancak düşen cisimlere karşı baret yerine kullanılmaz.",
     "i": "a1",
-    "sira": "101",
-    "l": "https://www.3m.com.tr/3M/tr_TR/p/d/v101055018/",
-    "": "101"
+    "l": "https://www.3m.com.tr/3M/tr_TR/p/d/v101055018/"
   },
   {
-    "tur": "Baret",
+    "t": "Baret",
     "k": "Elektrik Yalıtımlı Baret",
-    "s": "TS EN 397 / EN 50365",
-    "aciklama": "Elektrik işlerinde başı mekanik darbelere, erimiş metal sıçramalarına ve 1000 V AC değerine kadar elektriksel risklere karşı korur.",
+    "s": "102",
+    "a": "Elektrik işlerinde başı mekanik darbelere, erimiş metal sıçramalarına ve 1000 V AC değerine kadar elektriksel risklere karşı korur.",
     "i": "a2",
-    "sira": "102",
-    "l": "https://www.uvex-safety.com.tr/tr/ueruenler/koruyucu-baretler/uvex-pheos-e-s-wr-koruyucu-baret-9770031/",
-    "": "102"
+    "l": "https://www.uvex-safety.com.tr/tr/ueruenler/koruyucu-baretler/uvex-pheos-e-s-wr-koruyucu-baret-9770031/"
   },
   {
-    "tur": "Baret",
-    "k": "Yalıtımlı Yüksekte Çalışma Bareti",
-    "s": "TS EN 397 / EN 12492 / EN 50365",
-    "aciklama": "Yüksekte çalışma ve elektrik işlerinde başı mekanik darbelere, erimiş metal sıçramalarına ve elektriksel risklere karşı korur ve EN 12492 standardının havalandırma şartı hariç gerekliliklerini karşılar.",
-    "i": "a3",
-    "sira": "103",
-    "l": "https://www.uvex-safety.com.tr/tr/ueruenler/koruyucu-baretler/pronamic-alpine-e-beyaz-9736030/",
-    "": "103"
-  },
-  {
-    "tur": "İş Elbisesi",
-    "k": "Isıya Dayanıklı İş Ceketi",
-    "s": "EN ISO 11612",
-    "aciklama": "Dökümhane ve metal işleme çalışmalarında vücudun üst bölümünü ısıya ve erimiş metal sıçramalarına karşı korur.",
+    "t": "İş Elbisesi",
+    "k": "İş Elbisesi",
+    "s": "103",
+    "a": "Dökümhane ve metal işleme çalışmalarında vücudun üst bölümünü ısıya ve erimiş metal sıçramalarına karşı korur.",
     "i": "a4",
-    "sira": "104",
-    "l": "https://www.yildirimlargiyim.com.tr/u/15465/blo-guard-erimis-metal-sicramalarina-karsi-ceket",
-    "": "104"
+    "l": "https://www.yildirimlargiyim.com.tr/u/15465/blo-guard-erimis-metal-sicramalarina-karsi-ceket"
   },
   {
-    "tur": "İş Elbisesi",
-    "k": "Reflektörlü İş Kabanı",
-    "s": "EN ISO 20471 / EN 342 / EN 343",
-    "aciklama": "Açık hava ve inşaat çalışmalarında görünürlüğü artırırken yağışa ve soğuk hava koşullarına karşı koruma sağlar.",
-    "i": "a5",
-    "sira": "105",
-    "l": "https://www.yildirimlargiyim.com.tr/cift-renkli-hi-vis-kaban-sari-lacivert-xs",
-    "": "105"
-  },
-  {
-    "tur": "İş Elbisesi",
-    "k": "Reflektörlü Kışlık Kaban",
-    "s": "EN ISO 13688 / EN 342 / EN 343 / EN ISO 20471",
-    "aciklama": "Soğuk ve yağışlı açık hava çalışmalarında kullanıcının görünürlüğünü artırmak ve olumsuz hava koşullarına karşı korunmasını sağlamak amacıyla kullanılır.",
+    "t": "İş Elbisesi",
+    "k": "Reflektörlü İş Elbisesi",
+    "s": "104",
+    "a": "Soğuk ve yağışlı açık hava çalışmalarında kullanıcının görünürlüğünü artırmak ve olumsuz hava koşullarına karşı korunmasını sağlamak amacıyla kullanılır.",
     "i": "a6",
-    "sira": "106",
-    "l": "https://www.yildirimlargiyim.com.tr/u/13860/5-1-reflektorlu-kaban-hi-vis-kislik",
-    "": "106"
+    "l": "https://www.yildirimlargiyim.com.tr/u/13860/5-1-reflektorlu-kaban-hi-vis-kislik"
   },
   {
-    "tur": "İş Elbisesi",
-    "k": "Antistatik Kimyasal Koruyucu Tulum",
-    "s": "EN 1149-5 / EN 13034 / EN ISO 13982-1",
-    "aciklama": "Kimyasal maddelerle yapılan çalışmalarda havadaki katı parçacıklara, sınırlı sıvı kimyasal sıçramalarına ve elektrostatik yük birikimine karşı koruma sağlar.",
+    "t": "İş Elbisesi",
+    "k": "İş Elbisesi",
+    "s": "105",
+    "a": "Kimyasal maddelerle yapılan çalışmalarda havadaki katı parçacıklara, sınırlı sıvı kimyasal sıçramalarına ve elektrostatik yük birikimine karşı koruma sağlar.",
     "i": "a7",
-    "sira": "107",
-    "l": "https://www.ismont.com.tr/chemsafe-500-koruyucu-tulum-beyaz-l?c=1736",
-    "": "107"
+    "l": "https://www.ismont.com.tr/chemsafe-500-koruyucu-tulum-beyaz-l?c=1736"
   },
   {
-    "tur": "İş Elbisesi",
-    "k": "Kimyasal ve Biyolojik Koruyucu Tulum",
-    "s": "EN 13034 / EN 1073-2 / EN ISO 13982-1 / EN 14126 / EN 1149-5",
-    "aciklama": "Kimyasal ve biyolojik riskli çalışmalarda katı parçacıklara, sınırlı sıvı sıçramalarına, enfeksiyon etkenlerine, radyoaktif parçacık bulaşmasına ve elektrostatik yük birikimine karşı koruma sağlar.",
+    "t": "İş Elbisesi",
+    "k": "İş Elbisesi",
+    "s": "106",
+    "a": "Kimyasal ve biyolojik riskli çalışmalarda katı parçacıklara, sınırlı sıvı sıçramalarına, enfeksiyon etkenlerine, radyoaktif parçacık bulaşmasına ve elektrostatik yük birikimine karşı koruma sağlar.",
     "i": "a8",
-    "sira": "108",
-    "l": "https://www.uvex-safety.com.tr/tr/ueruenler/koruyucu-kiyafet-ve-i-s-kiyafetleri/uvex-5-6-classic-kimyasallara-karsi-koruyucu-tulum-9844909/",
-    "": "108"
+    "l": "https://www.uvex-safety.com.tr/tr/ueruenler/koruyucu-kiyafet-ve-i-s-kiyafetleri/uvex-5-6-classic-kimyasallara-karsi-koruyucu-tulum-9844909/"
   },
   {
-    "tur": "İş Elbisesi",
-    "k": "Elektrik Arkı Koruyucu Elbise",
-    "s": "EN 61482-2 / EN 61482-1-1 / EN 1149-5",
-    "aciklama": "Elektrik tesislerinde yapılan çalışmalarda elektrik arkının termal etkilerine ve elektrostatik yük birikimine karşı koruma sağlar ancak elektrik çarpmasına karşı yalıtım sağlamaz.",
-    "i": "a9",
-    "sira": "109",
-    "l": "https://www.ist.com.tr/tr/urun/tekstil-urunleri/electpro-g2l-ultrasoft-900-ark-koruyucu-operasyon-elbisesi-ceket-ve-pantolon",
-    "": "109"
-  },
-  {
-    "tur": "İş Elbisesi",
-    "k": "Kimyasal ve Biyolojik Koruyucu Tulum Tip 4/5/6",
-    "s": "EN ISO 13688 / EN 13034 / EN ISO 13982-1 / EN 14605 / EN 14126 / EN 1149-5",
-    "aciklama": "Kimyasal ve biyolojik riskli çalışma alanlarında sıvı kimyasal püskürmelerine, katı parçacıklara, enfeksiyon etkenlerine ve elektrostatik yük birikimine karşı koruma sağlar.",
+    "t": "İş Elbisesi",
+    "k": "İş Elbisesi",
+    "s": "107",
+    "a": "Kimyasal ve biyolojik riskli çalışma alanlarında sıvı kimyasal püskürmelerine, katı parçacıklara, enfeksiyon etkenlerine ve elektrostatik yük birikimine karşı koruma sağlar.",
     "i": "b0",
-    "sira": "110",
-    "l": "https://www.yildirimlargiyim.com.tr/cover-800-4b-koruyucu-tulum-tip-4-5-6-beyaz-xs",
-    "": "110"
+    "l": "https://www.yildirimlargiyim.com.tr/cover-800-4b-koruyucu-tulum-tip-4-5-6-beyaz-xs"
   },
   {
-    "tur": "İş Elbisesi",
-    "k": "Biyolojik Koruyucu Tulum",
-    "s": "EN 13034 / EN 1073-2 / EN ISO 13982-1 / EN 14126 / EN 1149-5",
-    "aciklama": "Biyolojik riskli çalışma alanlarında enfeksiyon etkenlerine, katı parçacıklara, sınırlı sıvı kimyasal sıçramalarına, radyoaktif parçacık bulaşmasına ve elektrostatik yük birikimine karşı koruma sağlar.",
+    "t": "İş Elbisesi",
+    "k": "İş Elbisesi",
+    "s": "108",
+    "a": "Biyolojik riskli çalışma alanlarında enfeksiyon etkenlerine, katı parçacıklara, sınırlı sıvı kimyasal sıçramalarına, radyoaktif parçacık bulaşmasına ve elektrostatik yük birikimine karşı koruma sağlar.",
     "i": "b1",
-    "sira": "111",
-    "l": "https://www.uvex-safety.com.tr/tr/ueruenler/koruyucu-kiyafet-ve-i-s-kiyafetleri/uvex-5-6-classic-kimyasallara-karsi-koruyucu-tulum-9844909/",
-    "": "111"
+    "l": "https://www.uvex-safety.com.tr/tr/ueruenler/koruyucu-kiyafet-ve-i-s-kiyafetleri/uvex-5-6-classic-kimyasallara-karsi-koruyucu-tulum-9844909/"
   },
   {
-    "tur": "İş Elbisesi",
-    "k": "Erimiş Metal Koruyucu Ceket",
-    "s": "EN ISO 11612",
-    "aciklama": "Metal döküm çalışmalarında vücudun üst bölümünü erimiş metal sıçramalarına ve termal risklere karşı korur.",
-    "i": "b2",
-    "sira": "112",
-    "l": "https://www.yildirimlargiyim.com.tr/u/15465/blo-guard-erimis-metal-sicramalarina-karsi-ceket",
-    "": "112"
-  },
-  {
-    "tur": "İş Elbisesi",
-    "k": "Isı ve Alev Koruyucu Ceket",
-    "s": "EN ISO 11612",
-    "aciklama": "Dökümhane ve yüksek sıcaklıkta metal işleme çalışmalarında ısıya, aleve ve erimiş metal sıçramalarına karşı koruma sağlar.",
+    "t": "İş Elbisesi",
+    "k": "İş Elbisesi",
+    "s": "109",
+    "a": "Dökümhane ve yüksek sıcaklıkta metal işleme çalışmalarında ısıya, aleve ve erimiş metal sıçramalarına karşı koruma sağlar.",
     "i": "b3",
-    "sira": "113",
-    "l": "https://www.yildirimlargiyim.com.tr/u/15465/blo-guard-erimis-metal-sicramalarina-karsi-ceket",
-    "": "113"
+    "l": "https://www.yildirimlargiyim.com.tr/u/15465/blo-guard-erimis-metal-sicramalarina-karsi-ceket"
   },
   {
-    "tur": "İş Elbisesi",
-    "k": "İtfaiyeci Elbisesi",
-    "s": "EN ISO 13688 / EN 469 / EN 1149-3 / EN 1149-5",
-    "aciklama": "Yangınla mücadele çalışmalarında itfaiyeciyi alev, radyan ısı, su nüfuziyeti ve elektrostatik yük birikimine karşı korur.",
+    "t": "İş Elbisesi",
+    "k": "İş Elbisesi",
+    "s": "110",
+    "a": "Yangınla mücadele çalışmalarında itfaiyeciyi alev, radyan ısı, su nüfuziyeti ve elektrostatik yük birikimine karşı korur.",
     "i": "b4",
-    "sira": "114",
-    "l": "https://www.ist.com.tr/tr/urun/tekstil-urunleri/fyrpro-xtreme-itfaiyeci-elbisesi-ceket-ve-pantolon",
-    "": "114"
+    "l": "https://www.ist.com.tr/tr/urun/tekstil-urunleri/fyrpro-xtreme-itfaiyeci-elbisesi-ceket-ve-pantolon"
   },
   {
-    "tur": "İş Ayakkabısı",
-    "k": "S1 Emniyet Ayakkabısı",
-    "s": "TS EN ISO 20345",
-    "aciklama": "Kuru çalışma ortamlarında ayak parmaklarını darbe ve sıkışmalara karşı korurken antistatik özellik ve topukta enerji emilimi sağlar.",
+    "t": "İş Ayakkabısı",
+    "k": "İş Ayakkabısı",
+    "s": "111",
+    "a": "Kuru çalışma ortamlarında ayak parmaklarını darbe ve sıkışmalara karşı korurken antistatik özellik ve topukta enerji emilimi sağlar.",
     "i": "b6",
-    "sira": "115",
-    "l": "https://www.yildirimlargiyim.com.tr/celik-burun-is-guvenligi-ayakkabisi-gri-suet-36",
-    "": "115"
+    "l": "https://www.yildirimlargiyim.com.tr/celik-burun-is-guvenligi-ayakkabisi-gri-suet-36"
   },
   {
-    "tur": "İş Ayakkabısı",
-    "k": "S2 Emniyet Ayakkabısı",
-    "s": "TS EN ISO 20345",
-    "aciklama": "Nemli çalışma ortamlarında ayak parmaklarını darbe ve sıkışmalara karşı korurken antistatik özellik ve üst yüzeyde su nüfuziyetine karşı direnç sağlar.",
+    "t": "İş Ayakkabısı",
+    "k": "İş Ayakkabısı",
+    "s": "112",
+    "a": "Nemli çalışma ortamlarında ayak parmaklarını darbe ve sıkışmalara karşı korurken antistatik özellik ve üst yüzeyde su nüfuziyetine karşı direnç sağlar.",
     "i": "b7",
-    "sira": "116",
-    "l": "https://www.yildirimlargiyim.com.tr/celik-burun-is-guvenligi-ayakkabisi-siyah-36",
-    "": "116"
+    "l": "https://www.yildirimlargiyim.com.tr/celik-burun-is-guvenligi-ayakkabisi-siyah-36"
   },
   {
-    "tur": "İş Ayakkabısı",
-    "k": "S3 Emniyet Ayakkabısı",
-    "s": "TS EN ISO 20345",
-    "aciklama": "İnşaat ve sanayi çalışmalarında darbe, sıkışma, taban delinmesi ve üst yüzeyden su nüfuziyetine karşı koruma sağlarken antistatik özellik taşır.",
+    "t": "İş Ayakkabısı",
+    "k": "İş Ayakkabısı",
+    "s": "113",
+    "a": "İnşaat ve sanayi çalışmalarında darbe, sıkışma, taban delinmesi ve üst yüzeyden su nüfuziyetine karşı koruma sağlarken antistatik özellik taşır.",
     "i": "b8",
-    "sira": "117",
-    "l": "https://www.yildirimlargiyim.com.tr/el-200-s3-deri-siyah-36",
-    "": "117"
+    "l": "https://www.yildirimlargiyim.com.tr/el-200-s3-deri-siyah-36"
   },
   {
-    "tur": "İş Ayakkabısı",
-    "k": "S3 HRO Emniyet Botu",
-    "s": "TS EN ISO 20345",
-    "aciklama": "Sıcak yüzeylerin bulunduğu çalışma alanlarında darbe, sıkışma, taban delinmesi ve su nüfuziyetine karşı koruma sağlayan botun dış tabanı 300°C temas ısısına karşı dirençlidir.",
+    "t": "İş Ayakkabısı",
+    "k": "İş Ayakkabısı",
+    "s": "114",
+    "a": "Sıcak yüzeylerin bulunduğu çalışma alanlarında darbe, sıkışma, taban delinmesi ve su nüfuziyetine karşı koruma sağlayan botun dış tabanı 300°C temas ısısına karşı dirençlidir.",
     "i": "b9",
-    "sira": "118",
-    "l": "https://www.yildirimlargiyim.com.tr/yds-el-170-ddr-s3-lp-celik-burunlu-is-guvenligi-botu-siyah-36",
-    "": "118"
+    "l": "https://www.yildirimlargiyim.com.tr/yds-el-170-ddr-s3-lp-celik-burunlu-is-guvenligi-botu-siyah-36"
   },
   {
-    "tur": "İş Ayakkabısı",
-    "k": "S3 SRC Emniyet Ayakkabısı",
-    "s": "TS EN ISO 20345",
-    "aciklama": "Kaygan zeminli endüstriyel çalışma alanlarında darbe, sıkışma, taban delinmesi ve su nüfuziyetine karşı koruma sağlarken kayma direnci sunar.",
+    "t": "İş Ayakkabısı",
+    "k": "İş Ayakkabısı",
+    "s": "115",
+    "a": "Kaygan zeminli endüstriyel çalışma alanlarında darbe, sıkışma, taban delinmesi ve su nüfuziyetine karşı koruma sağlarken kayma direnci sunar.",
     "i": "c0",
-    "sira": "119",
-    "l": "https://www.yildirimlargiyim.com.tr/el-200-s3-deri-siyah-36",
-    "": "119"
+    "l": "https://www.yildirimlargiyim.com.tr/el-200-s3-deri-siyah-36"
   },
   {
-    "tur": "İş Ayakkabısı",
-    "k": "S3 HRO SRC Emniyet Botu",
-    "s": "TS EN ISO 20345",
-    "aciklama": "Sıcak ve kaygan zeminlerde yapılan çalışmalarda darbe, sıkışma, taban delinmesi ve su nüfuziyetine karşı koruma sağlarken dış tabanı 300°C temas ısısına ve kaymaya karşı dirençlidir.",
+    "t": "İş Ayakkabısı",
+    "k": "İş Ayakkabısı",
+    "s": "116",
+    "a": "Sıcak ve kaygan zeminlerde yapılan çalışmalarda darbe, sıkışma, taban delinmesi ve su nüfuziyetine karşı koruma sağlarken dış tabanı 300°C temas ısısına ve kaymaya karşı dirençlidir.",
     "i": "c1",
-    "sira": "120",
-    "l": "https://www.ismont.com.tr/panda-merak-s3-hro-src-is-botu-siyah-38",
-    "": "120"
+    "l": "https://www.ismont.com.tr/panda-merak-s3-hro-src-is-botu-siyah-38"
   },
   {
-    "tur": "İş Ayakkabısı",
-    "k": "Elektrik Yalıtımlı Emniyet Ayakkabısı",
-    "s": "TS EN ISO 20345",
-    "aciklama": "Elektrik işlerinde kullanılmak üzere tasarlanan ayakkabı darbe, taban delinmesi, kayma ve sıcak yüzeylere karşı koruma sağlarken elektriksel koruma sınırları üreticinin uygunluk belgesine göre belirlenir.",
+    "t": "İş Ayakkabısı",
+    "k": "Elektrik Yalıtımlı İş Ayakkabısı",
+    "s": "117",
+    "a": "Elektrik işlerinde kullanılmak üzere tasarlanan ayakkabı darbe, taban delinmesi, kayma ve sıcak yüzeylere karşı koruma sağlarken elektriksel koruma sınırları üreticinin uygunluk belgesine göre belirlenir.",
     "i": "c2",
-    "sira": "121",
-    "l": "https://www.ismont.com.tr/giasco-flow-sb-fo-wru-src-elektrikci-ayakkabisi-siyah-39",
-    "": "121"
+    "l": "https://www.ismont.com.tr/giasco-flow-sb-fo-wru-src-elektrikci-ayakkabisi-siyah-39"
   },
   {
-    "tur": "İş Ayakkabısı",
-    "k": "İtfaiyeci Çizmesi",
-    "s": "TS EN ISO 20345 / EN 15090 / EN 13832-3",
-    "aciklama": "Yangınla mücadelede kullanılmak üzere tasarlanan çizmenin ısı, alev, mekanik ve kimyasal risklere karşı koruma seviyeleri ürünün uygunluk belgesinden doğrulanmalıdır.",
+    "t": "İş Ayakkabısı",
+    "k": "Yangına Dayanıklı İş Ayakkabısı",
+    "s": "118",
+    "a": "Yangınla mücadelede kullanılmak üzere tasarlanan çizmenin ısı, alev, mekanik ve kimyasal risklere karşı koruma seviyeleri ürünün uygunluk belgesinden doğrulanmalıdır.",
     "i": "c3",
-    "sira": "122",
-    "l": "",
-    "": "122"
+    "l": ""
   },
   {
-    "tur": "İş Ayakkabısı",
-    "k": "Koruyucu Burunsuz İş Botu",
-    "s": "TS EN ISO 20347",
-    "aciklama": "Koruyucu burun gerektirmeyen çalışma alanlarında ayakların korunması amacıyla kullanılır ancak ayak parmaklarının darbe ve sıkışmasına karşı sertifikalı koruma sağlamaz.",
+    "t": "İş Ayakkabısı",
+    "k": "İş Ayakkabısı",
+    "s": "119",
+    "a": "Koruyucu burun gerektirmeyen çalışma alanlarında ayakların korunması amacıyla kullanılır ancak ayak parmaklarının darbe ve sıkışmasına karşı sertifikalı koruma sağlamaz.",
     "i": "c4",
-    "sira": "123",
-    "l": "https://www.yildirimlargiyim.com.tr/is-botu-siyah-36",
-    "": "123"
+    "l": "https://www.yildirimlargiyim.com.tr/is-botu-siyah-36"
   },
   {
-    "tur": "İş Eldiveni",
-    "k": "Mekanik Koruyucu Eldiven",
-    "s": "EN 388 / EN ISO 21420",
-    "aciklama": "İnşaat, montaj, imalat ve taşıma çalışmalarında elleri aşınma, yırtılma, kesilme ve delinme gibi mekanik risklere karşı performans seviyeleri ölçüsünde korur.",
+    "t": "İş Eldiveni",
+    "k": "İş Eldiveni",
+    "s": "120",
+    "a": "İnşaat, montaj, imalat ve taşıma çalışmalarında elleri aşınma, yırtılma, kesilme ve delinme gibi mekanik risklere karşı performans seviyeleri ölçüsünde korur.",
     "i": "c5",
-    "sira": "124",
-    "l": "https://shop.beybi.com.tr/urun/pn5-zebra-polyester-no-11-cift-mavi-siyah",
-    "": "124"
+    "l": "https://shop.beybi.com.tr/urun/pn5-zebra-polyester-no-11-cift-mavi-siyah"
   },
   {
-    "tur": "İş Eldiveni",
-    "k": "Kimyasal Koruyucu Eldiven",
-    "s": "EN 388 / EN ISO 374-1 / EN ISO 374-5",
-    "aciklama": "Kimyasal işleme, endüstriyel temizlik ve bakım çalışmalarında elleri üreticinin belirttiği kimyasal maddelere ve mekanik risklere karşı korur.",
+    "t": "İş Eldiveni",
+    "k": "İş Eldiveni",
+    "s": "121",
+    "a": "Kimyasal işleme, endüstriyel temizlik ve bakım çalışmalarında elleri üreticinin belirttiği kimyasal maddelere ve mekanik risklere karşı korur.",
     "i": "c6",
-    "sira": "125",
-    "l": "https://www.ansell.com/tr/tr/products/alphatec-solvex-37-185",
-    "": "125"
+    "l": "https://www.ansell.com/tr/tr/products/alphatec-solvex-37-185"
   },
   {
-    "tur": "İş Eldiveni",
-    "k": "Kimyasal ve Biyolojik Koruyucu Eldiven",
-    "s": "EN 388 / EN ISO 374-1 / EN ISO 374-5",
-    "aciklama": "Gıda işleme, temizlik ve kimyasal madde kullanılan çalışmalarda elleri belirli kimyasallara, mikroorganizmalara ve hafif mekanik risklere karşı korur.",
+    "t": "İş Eldiveni",
+    "k": "İş Eldiveni",
+    "s": "122",
+    "a": "Gıda işleme, temizlik ve kimyasal madde kullanılan çalışmalarda elleri belirli kimyasallara, mikroorganizmalara ve hafif mekanik risklere karşı korur.",
     "i": "c7",
-    "sira": "126",
-    "l": "https://www.ansell.com/tr/tr/products/alphatec-87-085",
-    "": "126"
+    "l": "https://www.ansell.com/tr/tr/products/alphatec-87-085"
   },
   {
-    "tur": "İş Eldiveni",
-    "k": "Isıya Dayanıklı Eldiven",
-    "s": "EN 388 / EN 407 / EN 420",
-    "aciklama": "Sıcak malzemelerle gerçekleştirilen çalışmalarda elleri mekanik risklere ve ürünün belgelenmiş performans seviyeleri dahilindeki termal risklere karşı korur.",
+    "t": "İş Eldiveni",
+    "k": "İş Eldiveni",
+    "s": "123",
+    "a": "Sıcak malzemelerle gerçekleştirilen çalışmalarda elleri mekanik risklere ve ürünün belgelenmiş performans seviyeleri dahilindeki termal risklere karşı korur.",
     "i": "c8",
-    "sira": "127",
-    "l": "https://www.kkduzmani.com/urun/goodyear-16-174-is-eldiveni",
-    "": "127"
+    "l": "https://www.kkduzmani.com/urun/goodyear-16-174-is-eldiveni"
   },
   {
-    "tur": "İş Eldiveni",
-    "k": "Soğuğa Dayanıklı Eldiven",
-    "s": "EN 388 / EN 511",
-    "aciklama": "Soğuk hava depolarında ve düşük sıcaklıktaki çalışma ortamlarında elleri soğuğun zararlı etkilerine ve mekanik risklere karşı korur.",
+    "t": "İş Eldiveni",
+    "k": "İş Eldiveni",
+    "s": "124",
+    "a": "Soğuk hava depolarında ve düşük sıcaklıktaki çalışma ortamlarında elleri soğuğun zararlı etkilerine ve mekanik risklere karşı korur.",
     "i": "d0",
-    "sira": "128",
-    "l": "https://www.ansell.com/tr/tr/products/activarmr-78-103",
-    "": "128"
+    "l": "https://www.ansell.com/tr/tr/products/activarmr-78-103"
   },
   {
-    "tur": "İş Eldiveni",
-    "k": "Titreşim Önleyici Eldiven",
-    "s": "EN 388 / EN ISO 10819",
-    "aciklama": "Titreşimli el aletleriyle yapılan çalışmalarda ellere iletilen belirli frekanslardaki titreşimi azaltırken mekanik risklere karşı koruma sağlar.",
+    "t": "İş Eldiveni",
+    "k": "İş Eldiveni",
+    "s": "125",
+    "a": "Titreşimli el aletleriyle yapılan çalışmalarda ellere iletilen belirli frekanslardaki titreşimi azaltırken mekanik risklere karşı koruma sağlar.",
     "i": "d1",
-    "sira": "129",
-    "l": "https://www.hepsiburada.com/starline-e-125515-polyester-astar-kopuk-kaucuk-vibrasyon-eldiveni-en-iso-10819-en-388-3141a-pm-HBC0000JLU67F",
-    "": "129"
+    "l": "https://www.hepsiburada.com/starline-e-125515-polyester-astar-kopuk-kaucuk-vibrasyon-eldiveni-en-iso-10819-en-388-3141a-pm-HBC0000JLU67F"
   },
   {
-    "tur": "İş Eldiveni",
+    "t": "İş Eldiveni",
     "k": "Antistatik Eldiven",
-    "s": "EN 388 / EN 420 / EN 16350 / EN 1149-2",
-    "aciklama": "Elektrostatik boşalma riskinin kontrol edilmesi gereken çalışma alanlarında elektrostatik yük birikimini azaltır ve hafif mekanik risklere karşı koruma sağlar.",
+    "s": "126",
+    "a": "Elektrostatik boşalma riskinin kontrol edilmesi gereken çalışma alanlarında elektrostatik yük birikimini azaltır ve hafif mekanik risklere karşı koruma sağlar.",
     "i": "d2",
-    "sira": "130",
-    "l": "https://www.propazar.com/starline-e-42-antistatik-pu-eldiven",
-    "": "130"
+    "l": "https://www.propazar.com/starline-e-42-antistatik-pu-eldiven"
   },
   {
-    "tur": "İş Eldiveni",
-    "k": "Elektrik Yalıtımlı Eldiven Sınıf 00",
-    "s": "EN 60903",
-    "aciklama": "Alçak gerilim elektrik çalışmalarında elleri azami 500 V AC veya 750 V DC çalışma gerilimine kadar elektrik çarpmasına karşı korur.",
+    "t": "İş Eldiveni",
+    "k": "Elektrik Yalıtımlı Eldiven",
+    "s": "127",
+    "a": "Alçak gerilim elektrik çalışmalarında elleri azami 500 V AC veya 750 V DC çalışma gerilimine kadar elektrik çarpmasına karşı korur.",
     "i": "d3",
-    "sira": "131",
-    "l": "https://www.nidasafety.com/en/products/dpl-linepro-class-00-elektrikci-eldiveni-500-v-ac-en-60903-no-10",
-    "": "131"
+    "l": "https://www.nidasafety.com/en/products/dpl-linepro-class-00-elektrikci-eldiveni-500-v-ac-en-60903-no-10"
   },
   {
-    "tur": "İş Eldiveni",
-    "k": "Kaynakçı Eldiveni",
-    "s": "EN 388 / EN 407 / EN 12477",
-    "aciklama": "Kaynak ve benzeri metal işleme çalışmalarında elleri sıcak metal sıçramalarına, termal ve mekanik risklere karşı korur.",
+    "t": "İş Eldiveni",
+    "k": "İş Eldiveni",
+    "s": "128",
+    "a": "Kaynak ve benzeri metal işleme çalışmalarında elleri sıcak metal sıçramalarına, termal ve mekanik risklere karşı korur.",
     "i": "d4",
-    "sira": "132",
-    "l": "https://www.kkduzmani.com/urun/wr-welder-light-7",
-    "": "132"
+    "l": "https://www.kkduzmani.com/urun/wr-welder-light-7"
   },
   {
-    "tur": "İş Eldiveni",
-    "k": "Çelik Örgü Eldiven",
-    "s": "EN 1082-1",
-    "aciklama": "Et işleme, kasaplık ve elle kullanılan kesici bıçaklarla yapılan çalışmalarda elleri bıçak kesiklerine ve batmalarına karşı korur.",
+    "t": "İş Eldiveni",
+    "k": "Çelik Örgülü İş Eldiveni",
+    "s": "129",
+    "a": "Et işleme, kasaplık ve elle kullanılan kesici bıçaklarla yapılan çalışmalarda elleri bıçak kesiklerine ve batmalarına karşı korur.",
     "i": "d5",
-    "sira": "133",
-    "l": "https://eflatunsafety.com/urun/standart-metal-orgu-eldiven-5-parmak/",
-    "": "133"
+    "l": "https://eflatunsafety.com/urun/standart-metal-orgu-eldiven-5-parmak/"
   },
   {
-    "tur": "İş Eldiveni",
-    "k": "İtfaiyeci Eldiveni",
-    "s": "EN 659",
-    "aciklama": "Yangınla mücadele çalışmalarında elleri alev, ısı, mekanik riskler ve ürünün belgelenmiş diğer tehlikelerine karşı korur.",
+    "t": "İş Eldiveni",
+    "k": "İş Eldiveni",
+    "s": "130",
+    "a": "Yangınla mücadele çalışmalarında elleri alev, ısı, mekanik riskler ve ürünün belgelenmiş diğer tehlikelerine karşı korur.",
     "i": "d7",
-    "sira": "134",
-    "l": "https://www.ist.com.tr/tr/urun/diger-urunler/seiz-premium-itfaiyeci-eldiveni",
-    "": "134"
+    "l": "https://www.ist.com.tr/tr/urun/diger-urunler/seiz-premium-itfaiyeci-eldiveni"
   },
   {
-    "tur": "İş Eldiveni",
+    "t": "İş Eldiveni",
     "k": "Kesilmeye Dayanıklı Kolluk",
-    "s": "EN 388",
-    "aciklama": "Cam, sac ve keskin kenarlı metal malzemelerle yapılan çalışmalarda ön kolu F seviyesinde kesilme riskine karşı korur.",
+    "s": "131",
+    "a": "Cam, sac ve keskin kenarlı metal malzemelerle yapılan çalışmalarda ön kolu F seviyesinde kesilme riskine karşı korur.",
     "i": "d8",
-    "sira": "135",
-    "l": "https://shop.beybi.com.tr/urun/f-kesilmeye-direncli-kolluk",
-    "": "135"
+    "l": "https://shop.beybi.com.tr/urun/f-kesilmeye-direncli-kolluk"
   },
   {
-    "tur": "İş Gözlüğü",
-    "k": "Mekanik Koruyucu Gözlük",
-    "s": "EN 166",
-    "aciklama": "İmalat, montaj ve bakım çalışmalarında gözleri sıçrayan katı parçacıklara ve ürünün darbe dayanım seviyesi kapsamındaki mekanik risklere karşı korur.",
+    "t": "İş Gözlüğü",
+    "k": "İş Gözlüğü",
+    "s": "132",
+    "a": "İmalat, montaj ve bakım çalışmalarında gözleri sıçrayan katı parçacıklara ve ürünün darbe dayanım seviyesi kapsamındaki mekanik risklere karşı korur.",
     "i": "d9",
-    "sira": "136",
-    "l": "https://www.uvex-safety.com.tr/tr/ueruenler/koruyucu-goezluekler/uvex-pheos-cx2-goezluekler-9198015/",
-    "": "136"
+    "l": "https://www.uvex-safety.com.tr/tr/ueruenler/koruyucu-goezluekler/uvex-pheos-cx2-goezluekler-9198015/"
   },
   {
-    "tur": "İş Gözlüğü",
-    "k": "Kaynakçı Gözlüğü",
-    "s": "EN 166 / EN 169",
-    "aciklama": "Uygun filtre koyuluk derecesine sahip olmak şartıyla kaynak ve metal kesme çalışmalarında gözleri zararlı optik ışınıma ve mekanik risklere karşı korur.",
+    "t": "İş Gözlüğü",
+    "k": "İş Gözlüğü",
+    "s": "133",
+    "a": "Uygun filtre koyuluk derecesine sahip olmak şartıyla kaynak ve metal kesme çalışmalarında gözleri zararlı optik ışınıma ve mekanik risklere karşı korur.",
     "i": "e0",
-    "sira": "137",
-    "l": "https://www.uvex-safety.com.tr/tr/ueruenler/koruyucu-goezluekler/uvex-megasonic-koruyucu-kaynak-goezluekleri-9320045/",
-    "": "137"
+    "l": "https://www.uvex-safety.com.tr/tr/ueruenler/koruyucu-goezluekler/uvex-megasonic-koruyucu-kaynak-goezluekleri-9320045/"
   },
   {
-    "tur": "İş Gözlüğü",
-    "k": "Polarize İş Gözlüğü",
-    "s": "EN 166 / EN 172",
-    "aciklama": "Açık hava çalışmalarında güneş ışığından ve yansıtıcı yüzeylerden kaynaklanan parlamayı azaltarak gözlerin korunmasını sağlar.",
+    "t": "İş Gözlüğü",
+    "k": "İş Gözlüğü",
+    "s": "134",
+    "a": "Açık hava çalışmalarında güneş ışığından ve yansıtıcı yüzeylerden kaynaklanan parlamayı azaltarak gözlerin korunmasını sağlar.",
     "i": "e1",
-    "sira": "138",
-    "l": "https://www.uvex-safety.com.tr/tr/ueruenler/koruyucu-goezluekler/uvex-polavision-goezluekler-9231960/",
-    "": "138"
+    "l": "https://www.uvex-safety.com.tr/tr/ueruenler/koruyucu-goezluekler/uvex-polavision-goezluekler-9231960/"
   },
   {
-    "tur": "Siperlik",
-    "k": "Kaynakçı El Maskesi",
-    "s": "EN 175",
-    "aciklama": "Kaynak çalışmalarında uygun kaynak filtresiyle birlikte kullanıldığında yüzü ve gözleri zararlı optik ışınıma ve sıcak metal sıçramalarına karşı korur.",
+    "t": "Siperlik",
+    "k": "Kaynakçı El Siperi",
+    "s": "135",
+    "a": "Kaynak çalışmalarında uygun kaynak filtresiyle birlikte kullanıldığında yüzü ve gözleri zararlı optik ışınıma ve sıcak metal sıçramalarına karşı korur.",
     "i": "e2",
-    "sira": "139",
-    "l": "https://www.ist.com.tr/tr/urun/diger-urunler/climax-419-e-kaynakci-el-maskesi",
-    "": "139"
+    "l": "https://www.ist.com.tr/tr/urun/diger-urunler/climax-419-e-kaynakci-el-maskesi"
   },
   {
-    "tur": "Siperlik",
-    "k": "Baş Bantlı Kaynakçı Maskesi",
-    "s": "EN 175",
-    "aciklama": "Kaynak çalışmalarında eller serbest çalışmaya imkân verirken uygun kaynak filtresiyle yüzü ve gözleri zararlı optik ışınıma ve sıcak metal sıçramalarına karşı korur.",
+    "t": "Siperlik",
+    "k": "Takılabilir Kaynakçı Maskesi",
+    "s": "136",
+    "a": "Kaynak çalışmalarında eller serbest çalışmaya imkân verirken uygun kaynak filtresiyle yüzü ve gözleri zararlı optik ışınıma ve sıcak metal sıçramalarına karşı korur.",
     "i": "e3",
-    "sira": "140",
-    "l": "https://www.ist.com.tr/tr/urun/diger-urunler/chob-p-703-basa-takilabilir-kaynakci-maskesi",
-    "": "140"
+    "l": "https://www.ist.com.tr/tr/urun/diger-urunler/chob-p-703-basa-takilabilir-kaynakci-maskesi"
   },
   {
-    "tur": "Kulaklık",
-    "k": "İpli Kulak Tıkacı",
-    "s": "EN 352-2",
-    "aciklama": "Gürültülü çalışma ortamlarında kulağa ulaşan ses seviyesini azaltarak işitme kaybı riskine karşı 25 dB SNR değerinde koruma sağlar.",
+    "t": "Kulaklık",
+    "k": "Kulaklık",
+    "s": "137",
+    "a": "Gürültülü çalışma ortamlarında kulağa ulaşan ses seviyesini azaltarak işitme kaybı riskine karşı 25 dB SNR değerinde koruma sağlar.",
     "i": "e4",
-    "sira": "141",
-    "l": "https://www.ismont.com.tr/3m-1271-yikanabilir-ipli-kulak-tikaci-25-db-turuncu-standart",
-    "": "141"
+    "l": "https://www.ismont.com.tr/3m-1271-yikanabilir-ipli-kulak-tikaci-25-db-turuncu-standart"
   },
   {
-    "tur": "Kulaklık",
-    "k": "Baş Bantlı Kulaklık",
-    "s": "EN 352-1",
-    "aciklama": "Gürültülü endüstriyel çalışma ortamlarında kulağa ulaşan ses seviyesini azaltarak gürültü kaynaklı işitme kaybı riskine karşı koruma sağlar.",
+    "t": "Kulaklık",
+    "k": "Kulaklık",
+    "s": "138",
+    "a": "Gürültülü endüstriyel çalışma ortamlarında kulağa ulaşan ses seviyesini azaltarak gürültü kaynaklı işitme kaybı riskine karşı koruma sağlar.",
     "i": "e5",
-    "sira": "142",
-    "l": "https://www.ismont.com.tr/3m-optime-i-basbantli-kulaklik-standart-standart",
-    "": "142"
+    "l": "https://www.ismont.com.tr/3m-optime-i-basbantli-kulaklik-standart-standart"
   },
   {
-    "tur": "Kulaklık",
-    "k": "Barete Takılabilir Kulaklık",
-    "s": "EN 352-3",
-    "aciklama": "Baret kullanımının gerekli olduğu gürültülü çalışma alanlarında kulağa ulaşan ses seviyesini 28 dB SNR değeriyle azaltarak işitmenin korunmasına yardımcı olur.",
+    "t": "Kulaklık",
+    "k": "Kulaklık",
+    "s": "139",
+    "a": "Baret kullanımının gerekli olduğu gürültülü çalışma alanlarında kulağa ulaşan ses seviyesini 28 dB SNR değeriyle azaltarak işitmenin korunmasına yardımcı olur.",
     "i": "e6",
-    "sira": "143",
-    "l": "https://www.nidasafety.com/products/uvex-2630210-k10h-barete-takilabilir-kulaklik-28-db-yesil-siyah-en-352-3",
-    "": "143"
+    "l": "https://www.nidasafety.com/products/uvex-2630210-k10h-barete-takilabilir-kulaklik-28-db-yesil-siyah-en-352-3"
   },
   {
-    "tur": "Maske",
-    "k": "FFP1 Solunum Maskesi",
-    "s": "EN 149",
-    "aciklama": "Düşük riskli toz ve aerosol bulunan çalışma ortamlarında katı ve sıvı parçacıklara karşı en az %80 filtreleme verimi sağlar.",
+    "t": "Maske",
+    "k": "Solunum Maskesi FFP1",
+    "s": "140",
+    "a": "FFP1 Solunum Toz Maskesi",
     "i": "e7",
-    "sira": "144",
-    "l": "https://www.entegresafety.com/urun/era-1110-v-ffp1-nr-ventilli-katlanir-serisi-maske-25-li-paket-3580",
-    "": "144"
+    "l": "https://www.entegresafety.com/urun/era-1110-v-ffp1-nr-ventilli-katlanir-serisi-maske-25-li-paket-3580"
   },
   {
-    "tur": "Maske",
-    "k": "FFP2 Solunum Maskesi",
-    "s": "EN 149",
-    "aciklama": "Zararlı toz ve aerosollerin bulunduğu çalışma ortamlarında katı ve sıvı parçacıklara karşı en az %94 filtreleme verimi sağlar.",
+    "t": "Maske",
+    "k": "Solunum Maskesi FFP2",
+    "s": "141",
+    "a": "FFP2 Solunum Toz Maskesi",
     "i": "e8",
-    "sira": "145",
-    "l": "https://www.entegresafety.com/urun/era-9210-v-ffp2-nr-d-ventilli-premium-serisi-maske-3566",
-    "": "145"
+    "l": "https://www.entegresafety.com/urun/era-9210-v-ffp2-nr-d-ventilli-premium-serisi-maske-3566"
   },
   {
-    "tur": "Maske",
-    "k": "FFP3 Solunum Maskesi",
-    "s": "EN 149",
-    "aciklama": "Yüksek riskli toz ve aerosollerin bulunduğu uygun çalışma ortamlarında katı ve sıvı parçacıklara karşı en az %99 filtreleme verimi sağlar.",
+    "t": "Maske",
+    "k": "Solunum Maskesi FFP3",
+    "s": "142",
+    "a": "FFP3 Solunum Toz Maskesi",
     "i": "e9",
-    "sira": "146",
-    "l": "https://www.entegresafety.com/urun/era-9900-ac-v-ffp3-nr-d-ventilsiz-profesyonel-serisi-maske-3571",
-    "": "146"
+    "l": "https://www.entegresafety.com/urun/era-9900-ac-v-ffp3-nr-d-ventilsiz-profesyonel-serisi-maske-3571"
   },
   {
-    "tur": "Maske",
-    "k": "FFP1 Solunum Maskesi",
-    "s": "EN 149",
-    "aciklama": "Düşük riskli toz ve aerosollerin bulunduğu çalışma ortamlarında katı ve sıvı parçacıklara karşı en az %80 filtreleme verimi sağlar.",
+    "t": "Maske",
+    "k": "Aktif Karbonlu Solunum Maskesi FFP1",
+    "s": "143",
+    "a": "FFP1 Aktif Karbonlu Ventilli Toz Maskesi",
     "i": "f0",
-    "sira": "147",
-    "l": "https://www.entegresafety.com/urun/era-4110-v-ffp1-nr-d-ventilli-c-serisi-maske-3540",
-    "": "147"
+    "l": "https://www.entegresafety.com/urun/era-4110-v-ffp1-nr-d-ventilli-c-serisi-maske-3540"
   },
   {
-    "tur": "Maske",
-    "k": "FFP2 Solunum Maskesi",
-    "s": "EN 149",
-    "aciklama": "Zararlı toz ve aerosollerin bulunduğu çalışma ortamlarında katı ve sıvı parçacıklara karşı en az %94 filtreleme verimi sağlar.",
+    "t": "Maske",
+    "k": "Aktif Karbonlu Solunum Maskesi FFP2",
+    "s": "144",
+    "a": "FFP2 Aktif Karbonlu Ventilli Toz Maskesi",
     "i": "f1",
-    "sira": "148",
-    "l": "https://www.entegresafety.com/urun/era-9210-v-ffp2-nr-d-ventilli-premium-serisi-maske-3566",
-    "": "148"
+    "l": "https://www.entegresafety.com/urun/era-9210-v-ffp2-nr-d-ventilli-premium-serisi-maske-3566"
   },
   {
-    "tur": "Maske",
-    "k": "Aktif Karbonlu FFP3 Solunum Maskesi",
-    "s": "EN 149",
-    "aciklama": "Zararlı toz ve aerosollere karşı en az %99 filtreleme verimi sağlarken aktif karbon katmanı rahatsız edici kokuların azaltılmasına yardımcı olur ancak gaz filtresi yerine kullanılmaz.",
+    "t": "Maske",
+    "k": "Aktif Karbonlu Solunum Maskesi FFP3",
+    "s": "145",
+    "a": "FFP3 Aktif Karbonlu Ventilli Toz Maskesi",
     "i": "f2",
-    "sira": "149",
-    "l": "https://www.entegresafety.com/urun/era-8830-ac-v-ffp3-nr-d-ventilli-eraflex-serisi-maske-10-lu-paket-3562",
-    "": "149"
+    "l": "https://www.entegresafety.com/urun/era-8830-ac-v-ffp3-nr-d-ventilli-eraflex-serisi-maske-10-lu-paket-3562"
   },
   {
-    "tur": "Maske",
-    "k": "Tam Yüz Solunum Maskesi",
-    "s": "EN 136",
-    "aciklama": "Oksijenin yeterli olduğu kirli hava ortamlarında tehlikeye uygun filtreyle birlikte kullanıldığında gözleri, yüzü ve solunum yollarını zararlı maddelere karşı korur.",
+    "t": "Maske",
+    "k": "Gaz Maskesi (Tam Yüz)",
+    "s": "146",
+    "a": "Tam Yüz Gaz Maskesi",
     "i": "f3",
-    "sira": "150",
-    "l": "https://www.draeger.com/tr_tr/Products/X-plore-6300",
-    "": "150"
+    "l": "https://www.draeger.com/tr_tr/Products/X-plore-6300"
   },
   {
-    "tur": "Maske",
-    "k": "Yarım Yüz Solunum Maskesi",
-    "s": "EN 140",
-    "aciklama": "Oksijenin yeterli olduğu kirli hava ortamlarında tehlikeye uygun filtreyle birlikte kullanıldığında solunum yollarını zararlı gaz, buhar ve parçacıklara karşı korur.",
+    "t": "Maske",
+    "k": "Gaz Maskesi (Yarım Yüz)",
+    "s": "147",
+    "a": "Yarım Yüz Gaz Maskesi",
     "i": "f4",
-    "sira": "151",
-    "l": "https://www.draeger.com/tr_tr/Products/X-plore-3000",
-    "": "151"
+    "l": "https://www.draeger.com/tr_tr/Products/X-plore-3000"
   },
   {
-    "tur": "Maske",
-    "k": "ABEK1 P3 Kombine Filtre",
-    "s": "EN 14387",
-    "aciklama": "Uygun solunum maskesiyle birlikte kullanıldığında belirli organik ve inorganik gazlara, asidik gazlara, amonyak ve türevlerine ve zararlı parçacıklara karşı koruma sağlar.",
+    "t": "Maske",
+    "k": "Gaz Maske Filtresi",
+    "s": "148",
+    "a": "A Organik Gaz, B İnorgonik Gaz, E Asit Buharı, K Amonyak Türevleri (Gaz Filtresi)",
     "i": "f7",
-    "sira": "152",
-    "l": "https://www.yildirimlargiyim.com.tr/gvs-abek1-p3-yedek-filtre-1-cift",
-    "": "152"
+    "l": "https://www.yildirimlargiyim.com.tr/gvs-abek1-p3-yedek-filtre-1-cift"
   },
   {
-    "tur": "Yüksekte Çalışma",
+    "t": "Yüksekte Çalışma",
     "k": "Tam Vücut Emniyet Kemeri",
-    "s": "EN 358 / EN 361",
-    "aciklama": "Yüksekte yapılan çalışmalarda uygun bağlantı ve ankraj ekipmanlarıyla birlikte kullanıldığında düşüşün durdurulmasını ve çalışma konumlandırmasını sağlar.",
+    "s": "149",
+    "a": "Yüksekte yapılan çalışmalarda uygun bağlantı ve ankraj ekipmanlarıyla birlikte kullanıldığında düşüşün durdurulmasını ve çalışma konumlandırmasını sağlar.",
     "i": "g1",
-    "sira": "153",
-    "l": "https://www.ismont.com.tr/3m-protecta-e200-yelek-tipi-emniyet-kemeri-standart-m-l",
-    "": "153"
+    "l": "https://www.ismont.com.tr/3m-protecta-e200-yelek-tipi-emniyet-kemeri-standart-m-l"
   },
   {
-    "tur": "Yüksekte Çalışma",
+    "t": "Yüksekte Çalışma",
     "k": "Çok Amaçlı Tam Vücut Emniyet Kemeri",
-    "s": "EN 358 / EN 361 / EN 813",
-    "aciklama": "Yüksekte çalışma ve iple erişim faaliyetlerinde uygun sistemlerle birlikte kullanıldığında düşüş durdurma, çalışma konumlandırma ve oturma askısı işlevlerini sağlar.",
+    "s": "150",
+    "a": "Yüksekte çalışma ve iple erişim faaliyetlerinde uygun sistemlerle birlikte kullanıldığında düşüş durdurma, çalışma konumlandırma ve oturma askısı işlevlerini sağlar.",
     "i": "g2",
-    "sira": "154",
-    "l": "https://www.yildirimlargiyim.com.tr/arga-wolf-fast-comfort-dusus-durdurma-kemeri-xs-s",
-    "": "154"
+    "l": "https://www.yildirimlargiyim.com.tr/arga-wolf-fast-comfort-dusus-durdurma-kemeri-xs-s"
   },
   {
-    "tur": "Yüksekte Çalışma",
+    "t": "Yüksekte Çalışma",
     "k": "Çelik Karabina",
-    "s": "EN 362",
-    "aciklama": "Yüksekte çalışma ve düşüşten korunma sistemlerinde uygun kişisel koruyucu donanım bileşenlerinin güvenli biçimde birbirine bağlanmasını sağlar.",
+    "s": "151",
+    "a": "Yüksekte çalışma ve düşüşten korunma sistemlerinde uygun kişisel koruyucu donanım bileşenlerinin güvenli biçimde birbirine bağlanmasını sağlar.",
     "i": "g4",
-    "sira": "155",
-    "l": "https://www.yildirimlargiyim.com.tr/arga-hks-22-t-oval-tip-celik-karabina-22-mm",
-    "": "155"
+    "l": "https://www.yildirimlargiyim.com.tr/arga-hks-22-t-oval-tip-celik-karabina-22-mm"
   },
   {
-    "tur": "Yüksekte Çalışma",
+    "t": "Yüksekte Çalışma",
     "k": "Çift Kollu Şok Emicili Lanyard",
-    "s": "TS EN 355",
-    "aciklama": "Yüksekte yapılan çalışmalarda uygun emniyet kemeri ve ankrajla birlikte kullanıldığında düşüş sırasında oluşan darbe kuvvetini azaltır ve bağlantı noktaları arasında geçişe imkân verir.",
+    "s": "152",
+    "a": "Yüksekte yapılan çalışmalarda uygun emniyet kemeri ve ankrajla birlikte kullanıldığında düşüş sırasında oluşan darbe kuvvetini azaltır ve bağlantı noktaları arasında geçişe imkân verir.",
     "i": "g3",
-    "sira": "156",
-    "l": "https://www.ismont.com.tr/3m-protecta-cift-ayakli-sok-emicili-lanyard-standart-standart",
-    "": "156"
+    "l": "https://www.ismont.com.tr/3m-protecta-cift-ayakli-sok-emicili-lanyard-standart-standart"
   },
   {
-    "tur": "Yüksekte Çalışma",
+    "t": "Yüksekte Çalışma",
     "k": "Çift Kollu Lanyard",
-    "s": "EN 354",
-    "aciklama": "Yüksekte çalışmalarda uygun bağlantı sisteminin parçası olarak kullanılır ancak tek başına düşüş sırasında oluşan darbe kuvvetini sönümlemez.",
+    "s": "153",
+    "a": "Yüksekte çalışmalarda uygun bağlantı sisteminin parçası olarak kullanılır ancak tek başına düşüş sırasında oluşan darbe kuvvetini sönümlemez.",
     "i": "g5",
-    "sira": "157",
-    "l": "https://www.yildirimlargiyim.com.tr/karam-cift-kol-09-02-statik-halatli-karabinali",
-    "": "157"
+    "l": "https://www.yildirimlargiyim.com.tr/karam-cift-kol-09-02-statik-halatli-karabinali"
   },
   {
-    "tur": "İtfaiye / Söndürme",
+    "t": "İtfaiye / Söndürme",
     "k": "Çelik Tüplü Bağımsız Solunum Seti",
-    "s": "EN 137",
-    "aciklama": "Yangınla mücadele ve uygun kurtarma çalışmalarında ortam havasından bağımsız basınçlı solunum havası sağlayarak kullanıcıyı zehirli duman, gaz ve oksijen yetersizliğine karşı korur.",
+    "s": "154",
+    "a": "Yangınla mücadele ve uygun kurtarma çalışmalarında ortam havasından bağımsız basınçlı solunum havası sağlayarak kullanıcıyı zehirli duman, gaz ve oksijen yetersizliğine karşı korur.",
     "i": "j0",
-    "sira": "158",
-    "l": "https://www.ist.com.tr/tr/urun/diger-urunler/3m-scott-sigma-2-type-2-celik-hava-tuplu-solunum-seti",
-    "": "158"
+    "l": "https://www.ist.com.tr/tr/urun/diger-urunler/3m-scott-sigma-2-type-2-celik-hava-tuplu-solunum-seti"
   },
   {
-    "tur": "İtfaiye / Söndürme",
+    "t": "İtfaiye / Söndürme",
     "k": "İtfaiyeci Elbisesi",
-    "s": "EN ISO 13688 / EN 469 / EN 1149-3 / EN 1149-5",
-    "aciklama": "Yangınla mücadele çalışmalarında itfaiyeciyi alev, radyan ısı, su nüfuziyeti ve elektrostatik yük birikimine karşı korur.",
+    "s": "155",
+    "a": "Yangınla mücadele çalışmalarında itfaiyeciyi alev, radyan ısı, su nüfuziyeti ve elektrostatik yük birikimine karşı korur.",
     "i": "j1",
-    "sira": "159",
-    "l": "https://www.ist.com.tr/tr/urun/tekstil-urunleri/fyrpro-xtreme-itfaiyeci-elbisesi-ceket-ve-pantolon",
-    "": "159"
+    "l": "https://www.ist.com.tr/tr/urun/tekstil-urunleri/fyrpro-xtreme-itfaiyeci-elbisesi-ceket-ve-pantolon"
   },
   {
-    "tur": "İtfaiye / Söndürme",
+    "t": "İtfaiye / Söndürme",
     "k": "Alüminize Yangına Yaklaşma Elbisesi",
-    "s": "EN 1486",
-    "aciklama": "Yoğun radyan ısının bulunduğu özel yangınla mücadele çalışmalarında vücudu yüksek ısı ve alevin zararlı etkilerine karşı korur.",
+    "s": "156",
+    "a": "Yoğun radyan ısının bulunduğu özel yangınla mücadele çalışmalarında vücudu yüksek ısı ve alevin zararlı etkilerine karşı korur.",
     "i": "j2",
-    "sira": "160",
-    "l": "https://www.ist.com.tr/tr/urun/tekstil-urunleri/fyral-9000-aluminize-yangina-yaklasma-elbisesi",
-    "": "160"
+    "l": "https://www.ist.com.tr/tr/urun/tekstil-urunleri/fyral-9000-aluminize-yangina-yaklasma-elbisesi"
   },
   {
-    "tur": "İtfaiye / Söndürme",
+    "t": "İtfaiye / Söndürme",
     "k": "Alüminize Dökümcü Başlığı",
-    "s": "EN ISO 11612",
-    "aciklama": "Dökümhane ve yüksek sıcaklıktaki metal işleme çalışmalarında baş ve boyun bölgesini radyan ısıya ve erimiş metal sıçramalarına karşı korur.",
+    "s": "157",
+    "a": "Dökümhane ve yüksek sıcaklıktaki metal işleme çalışmalarında baş ve boyun bölgesini radyan ısıya ve erimiş metal sıçramalarına karşı korur.",
     "i": "j3",
-    "sira": "161",
-    "l": "https://www.ist.com.tr/tr/urun/diger-urunler/fyral-820v-aluminize-dokumcu-basligi",
-    "": "161"
+    "l": "https://www.ist.com.tr/tr/urun/diger-urunler/fyral-820v-aluminize-dokumcu-basligi"
   },
   {
-    "tur": "İtfaiye / Söndürme",
+    "t": "İtfaiye / Söndürme",
     "k": "Alüminize Tozluk",
-    "s": "",
-    "aciklama": "Dökümhane çalışmalarında ayak ve alt bacak bölgesini radyan ısıdan ve erimiş metal sıçramalarından korumak amacıyla kullanılır ancak bağlantıdaki ürün tozluk olmadığı için standardı doğrulanamamıştır.",
+    "s": "158",
+    "a": "Dökümhane çalışmalarında ayak ve alt bacak bölgesini radyan ısıdan ve erimiş metal sıçramalarından korumak amacıyla kullanılır ancak bağlantıdaki ürün tozluk olmadığı için standardı doğrulanamamıştır.",
     "i": "j4",
-    "sira": "162",
-    "l": "https://www.ist.com.tr/tr/urun/diger-urunler/fyral-820v-aluminize-dokumcu-basligi",
-    "": "162"
+    "l": "https://www.ist.com.tr/tr/urun/diger-urunler/fyral-820v-aluminize-dokumcu-basligi"
   }
 ]
