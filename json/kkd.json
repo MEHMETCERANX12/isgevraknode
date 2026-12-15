@@ -520,5 +520,50 @@
     "i": "j4",
     "x": "158",
     "l": "https://www.ist.com.tr/tr/urun/diger-urunler/fyral-820v-aluminize-dokumcu-basligi"
+  },
+  {
+    "t": "Baret",
+    "k": "Yüksekte Çalışma Bareti",
+    "s": "EN 12492",
+    "a": "Yüksekte çalışma ve teknik kurtarma sırasında başı darbelere karşı korumak için kullanılır.",
+    "i": "y0",
+    "x": 200,
+    "l": "https://www.yildirimlargiyim.com.tr/dagci-bareti-starline-fume-standart"
+  },
+  {
+    "t": "İş Gözlüğü",
+    "k": "Füme Koruyucu İş Gözlüğü",
+    "s": "EN 166 / EN ISO 16321-1 / EN 172",
+    "a": "Parlak ışığa maruz kalınan işlerde parlamayı azaltmak ve gözleri mekanik risklere karşı korumak için kullanılır.",
+    "i": "y1",
+    "x": 201,
+    "l": "https://www.yildirimlargiyim.com.tr/uvex-pheos-23-gri-fume-gozluk-siyah-gri-standart"
+  },
+  {
+    "t": "Maske",
+    "k": "P3 Partikül Filtresi",
+    "s": "EN 143",
+    "a": "Uyumlu Rd40 solunum maskesiyle toz ve diğer partiküllere karşı kullanılır; gaz ve buhar filtresi değildir.",
+    "i": "y2",
+    "x": 202,
+    "l": "https://www.yildirimlargiyim.com.tr/p3-toz-filtresi-en-143-rd40"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Geri Sarımlı Düşüş Durdurucu",
+    "s": "EN 360",
+    "a": "Uygun ankraj ve tam vücut kemeriyle birlikte yüksekte çalışma sırasında düşüşü durdurmak için kullanılır.",
+    "i": "y3",
+    "x": 203,
+    "l": "https://www.yildirimlargiyim.com.tr/arga-ares-srl-10-sh-ares-edge-g-sarimli-d-d-10-m"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Mobil Yatay Yaşam Hattı",
+    "s": "EN 795",
+    "a": "Uygun sabitleme noktaları arasında yatay hareket eden çalışanlar için geçici bağlantı hattı sağlar.",
+    "i": "y4",
+    "x": 204,
+    "l": "https://www.yildirimlargiyim.com.tr/arga-m-200-17-m-yatay-y-hatti-2-kis-5-20-m"
   }
 ]
