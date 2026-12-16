@@ -565,5 +565,77 @@
     "i": "y4",
     "x": 163,
     "l": "https://www.yildirimlargiyim.com.tr/arga-m-200-17-m-yatay-y-hatti-2-kis-5-20-m"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "İş Ayakkabısı",
+    "s": "EN ISO 20345 – S1P",
+    "a": "Burun darbesi ve tabandan delinme riski bulunan kuru çalışma alanlarında kullanılır.",
+    "i": "y5",
+    "x": 200,
+    "l": "https://www.ismont.com.tr/yds-flpp-1606-s1p-policap-suet-ayakkabi-gri-38"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "İş Çizmesi",
+    "s": "EN ISO 20345 – S4",
+    "a": "Islak çalışma alanlarında su geçirmez gövde ve burun koruması sağlar.",
+    "i": "y6",
+    "x": 201,
+    "l": "https://www.ismont.com.tr/polly-boot-galaxy-vega-s4-celik-burunlu-is-cizmesi-siyah-41"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "İş Çizmesi",
+    "s": "EN ISO 20345 – S5",
+    "a": "Islak çalışma alanlarında burun darbesi ve tabandan delinme risklerine karşı kullanılır.",
+    "i": "y7",
+    "x": 202,
+    "l": "https://www.ismont.com.tr/polly-boot-vega-s5-celik-burun-taban-is-cizmesi-haki-39"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "İş Ayakkabısı",
+    "s": "EN ISO 20345 – S1PS",
+    "a": "Kuru alanlarda burun darbesine ve metal olmayan ara tabanıyla delinmeye karşı koruma sağlar.",
+    "i": "y8",
+    "x": 203,
+    "l": "https://www.ismont.com.tr/panda-brindisi-new-s1p-esd-ayakkabi-mavi-42"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "İş Ayakkabısı",
+    "s": "EN ISO 20345 – S3S",
+    "a": "Burun darbesi ve tabandan delinme riski bulunan, sayaya su teması olabilen işlerde kullanılır; tüm ayakkabının su geçirmez olduğunu göstermez.",
+    "i": "y9",
+    "x": 204,
+    "l": "https://www.ismont.com.tr/panda-super-auge-s3s-fo-lg-sr-esd-ayakkabi-gri-45"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Koruyucu Yağmurluk",
+    "s": "EN ISO 14116 / EN 343 / EN ISO 20471 Sınıf 3",
+    "a": "Yağışlı çalışma alanlarında görünürlüğü artırır ve sınırlı alev yayılımı özelliği sağlar.",
+    "i": "y10",
+    "x": 205,
+    "l": "https://www.ismont.com.tr/ismontpro-alev-almaz-yagmurluk-neon-sari-s"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Elektrik Arkı Koruyucu Tulum",
+    "s": "EN 61482-2 Sınıf 1",
+    "a": "Elektrik arkının ısıl etkilerine karşı kullanılır; elektrik çarpmasına karşı yalıtım sağlamaz.",
+    "i": "y11",
+    "x": 206,
+    "l": "https://www.ismont.com.tr/ismontpro-flametuff-alev-almaz-antistatik-tulum-lacivert-l"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Kimyasal Koruyucu Tulum",
+    "s": "EN 14605 Tip 3/4 / EN 14126 / EN 1149-5 / EN 1073-2",
+    "a": "Uygunluğu değerlendirilen kimyasalların sıvı jetlerine ve püskürmelerine karşı kullanılır.",
+    "i": "y12",
+    "x": 207,
+    "l": "https://www.ismont.com.tr/3m-4570-gri-tulum-tip3-m-gri-m"
   }
 ]
