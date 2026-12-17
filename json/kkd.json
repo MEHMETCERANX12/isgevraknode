@@ -637,5 +637,113 @@
     "i": "y12",
     "x": 207,
     "l": "https://www.ismont.com.tr/3m-4570-gri-tulum-tip3-m-gri-m"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "İş Ayakkabısı",
+    "s": "EN ISO 20345 – S1PL",
+    "a": "Burun darbesi ve tabandan delinme riski bulunan kuru çalışma alanlarında kullanılır. PL, metal içermeyen delinme dirençli ara tabanı belirtir.",
+    "i": "ku0",
+    "x": 208,
+    "l": "https://www.kkduzmani.com/urun/goodyear-outlander-s1p-esd-hro-is-ayakkabisi"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "İş Ayakkabısı",
+    "s": "EN ISO 20345 – S3L",
+    "a": "Burun darbesi ve tabandan delinme riski bulunan çalışma alanlarında kullanılır. PL tipi metal içermeyen ara tabanı vardır; S3L, ayakkabının tamamının su geçirmez olduğu anlamına gelmez.",
+    "i": "ku1",
+    "x": 209,
+    "l": "https://www.kkduzmani.com/urun/uvex-6803-s3-is-ayakkabisi-44"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "İtfaiyeci Çizmesi",
+    "s": "EN 15090",
+    "a": "Yangına müdahalede ayakları ısı, alev ve mekanik risklere karşı korumak için kullanılır.",
+    "i": "ku2",
+    "x": 210,
+    "l": "https://www.kkduzmani.com/urun/etche-itfaiyeci-cizmesi"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "Elektrik Yalıtımlı Çizme",
+    "s": "EN 50321 Sınıf 2",
+    "a": "Elektrik çalışmalarında ayak yoluyla elektrik çarpması riskine karşı kullanılır. Seçim, çalışma gerilimine ve ürünün işaretlemesine göre yapılır.",
+    "i": "ku3",
+    "x": 211,
+    "l": "https://www.kkduzmani.com/urun/respirex-elektrikci-cizmesi"
+  },
+  {
+    "t": "Baret",
+    "k": "İtfaiyeci Kaskı",
+    "s": "EN 443 / EN 14458",
+    "a": "Yangına müdahale sırasında başı darbe ve ısıya karşı korumak için kullanılır. EN 14458, kaskın göz ve yüz koruyucusuna aittir.",
+    "i": "ku4",
+    "x": 212,
+    "l": "https://www.kkduzmani.com/urun/pab-fire-itfaiyeci-bareti-kaski"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "İtfaiyeci Başlığı",
+    "s": "EN ISO 13911",
+    "a": "Yangına müdahalede, kask ve solunum maskesiyle birlikte baş ve boyunda açıkta kalan bölgeleri ısı ve aleve karşı korumak için kullanılır.",
+    "i": "ku5",
+    "x": 213,
+    "l": "https://www.kkduzmani.com/urun/yangindan-koruyucu-orme-baslik"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Kaynakçı İş Elbisesi",
+    "s": "EN ISO 11611 Sınıf 2 / EN ISO 11612 / EN 1149-5",
+    "a": "Kaynak sırasında daha yoğun metal sıçraması ve radyant ısı riski bulunan işlerde kullanılır.",
+    "i": "ku6",
+    "x": 214,
+    "l": "https://www.kkduzmani.com/urun/alev-almaz-elbise-proweld"
+  },
+  {
+    "t": "İş Gözlüğü",
+    "k": "Kapalı Gözlük",
+    "s": "EN 166 / EN 170",
+    "a": "Toz, sıvı sıçraması ve mekanik risklere karşı gözleri çevreleyen kapalı koruma sağlar; camı UV filtrelidir.",
+    "i": "ku7",
+    "x": 215,
+    "l": "https://www.kkduzmani.com/urun/goggles-gozluk-uvex-u-sonic"
+  },
+  {
+    "t": "Maske",
+    "k": "Acil Kaçış Maskesi",
+    "s": "DIN 58647-7 / EN 140 / EN 14387",
+    "a": "Belirtilen gaz ve buharların bulunduğu ortamdan acil çıkış içindir. Müdahale, çalışma veya oksijeni yetersiz ortamlarda kullanım için değildir.",
+    "i": "ku8",
+    "x": 216,
+    "l": "https://www.kkduzmani.com/urun/acil-kacis-maskesi-poliblitz-sekur"
+  },
+  {
+    "t": "Maske",
+    "k": "P1 Partikül Filtresi",
+    "s": "EN 143 – P1 R",
+    "a": "Uyumlu maskeyle katı ve sıvı partiküllere karşı kullanılır. Gaz ve buhar filtresi değildir.",
+    "i": "ku9",
+    "x": 217,
+    "l": "https://www.kkduzmani.com/urun/3m-5911-p1-r-partikul-filtresi"
+  },
+  {
+    "t": "Maske",
+    "k": "P2 Partikül Filtresi",
+    "s": "EN 143 – P2 R",
+    "a": "Uyumlu maskeyle katı ve sıvı partiküllere karşı kullanılır; P1 sınıfından daha yüksek partikül tutma performansına sahiptir. Gaz ve buhar filtresi değildir.",
+    "i": "ku10",
+    "x": 218,
+    "l": "https://www.kkduzmani.com/urun/3m-5925-p2-r-partikul-filtresi"
+  },
+  {
+    "t": "Maske",
+    "k": "Gaz ve Partikül Filtresi",
+    "s": "EN 14387 – ABEK / EN 143 – P3",
+    "a": "Uyumlu Rd40 solunum maskesiyle, filtre tipinin kapsadığı gaz ve buharlarla birlikte partiküllere karşı kullanılır.",
+    "i": "ku11",
+    "x": 219,
+    "l": "https://www.kkduzmani.com/urun/abek-p3-rd40-filtre-sekur"
   }
 ]
