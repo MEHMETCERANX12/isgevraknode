@@ -745,5 +745,41 @@
     "i": "ku11",
     "x": 219,
     "l": "https://www.kkduzmani.com/urun/abek-p3-rd40-filtre-sekur"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Kesilmeye Dirençli Eldiven",
+    "s": "EN 388 – 4X42B / EN ISO 21420",
+    "a": "Keskin kenarlı parçaların elle taşınması ve montajı sırasında kesilme riskini azaltmak için kullanılır. EN 388 kesilme seviyesi B’dir.",
+    "i": "by0",
+    "x": 220,
+    "l": "https://shop.beybi.com.tr/urun/cnmf200b-kesilmeye-dayanikli-mikro-kopuk-nitril-kapli-eldiven"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Kesilmeye Dirençli Eldiven",
+    "s": "EN 388 – 1542C / EN ISO 21420",
+    "a": "Keskin kenarlı parçalarla çalışırken kesilme riskini azaltmak için kullanılır. EN 388 kesilme seviyesi C’dir.",
+    "i": "by1",
+    "x": 221,
+    "l": "https://shop.beybi.com.tr/urun/cz510c"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Kesilmeye Dirençli Eldiven",
+    "s": "EN 388 – 4X42D / EN ISO 21420",
+    "a": "Sac ve keskin metal parçaları elle taşırken kesilme riskini azaltmak için kullanılır. EN 388 kesilme seviyesi D’dir.",
+    "i": "by2",
+    "x": 222,
+    "l": "https://shop.beybi.com.tr/urun/cnmf600d-kesilmeye-dayanikli-mikro-kopuk-nitril-kapli-eldiven"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Kimyasal Koruyucu Eldiven",
+    "s": "EN ISO 374-1 Tip A JKLNOT / EN ISO 374-5 / EN 388 – 3001X",
+    "a": "Belirtilen kimyasallarla çalışırken kullanılır. N işareti, %99 asetik asit testini belirtir; uygunluk, kullanılan maddeye, derişime ve temas koşullarına göre değerlendirilir.",
+    "i": "by3",
+    "x": 223,
+    "l": "https://shop.beybi.com.tr/urun/ntl33"
   }
 ]
