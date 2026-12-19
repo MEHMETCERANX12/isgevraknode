@@ -781,5 +781,86 @@
     "i": "by3",
     "x": 223,
     "l": "https://shop.beybi.com.tr/urun/ntl33"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "Suya Dayanıklı İş Ayakkabısı",
+    "s": "EN ISO 20345:2022 – S7S",
+    "a": "Islak işlerde koruyucu burun, metal içermeyen PS ara taban ve ayakkabının tamamında suya dayanım gereken durumlarda kullanılır.",
+    "i": "ns0",
+    "x": 224,
+    "l": "https://www.nidasafety.com/products/base-b01713-helsinki-s7s-esd-lg-sc-fo-sr-su-gecirmez-is-ayakkabisi-boa-bagcik"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Kesilmeye Dirençli Eldiven",
+    "s": "EN 388 – 4X42E",
+    "a": "Sac, cam ve benzeri keskin kenarlı parçalarla çalışırken E seviyesinde kesilme direnci sağlar.",
+    "i": "ns1",
+    "x": 225,
+    "l": "https://www.nidasafety.com/products/honeyell-coreshield-siyah-kopuk-mikro-nitril-kaplama-bas-parmak-takviyeli-13-ilmek?variant=55542613246120"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Kesilme ve Darbe Korumalı Eldiven",
+    "s": "EN 388 – Kesilme F / Darbe P",
+    "a": "Keskin kenarlı parçalar taşınırken F seviyesinde kesilme direnci ve el üstünde darbe koruması sağlar.",
+    "i": "ns2",
+    "x": 226,
+    "l": "https://www.nidasafety.com/products/honeywell-2332905-rig-dogtm-waterproof-standart-bilek-avuc-ici-kesilme-direncli-su-gecirmez-parmak-ve-el-ustu-kisimlari-ekstra-takviyeli-darbe-dayanimli-p?variant=55542616817832"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Kaynakçı Eldiveni",
+    "s": "EN 12477 Tip A / EN 407 – 43314X",
+    "a": "Kaynak işlerinde sıcak yüzey teması ve küçük erimiş metal sıçramalarına karşı kullanılır. Temas ısısı seviyesi 3 bir laboratuvar sınıfıdır; güvenli tutma süresi değildir.",
+    "i": "ns3",
+    "x": 227,
+    "l": "https://www.nidasafety.com/products/delta-plus-ter300-isiya-dayanikli-kaynakci-deri-is-eldiveni"
+  },
+  {
+    "t": "Kulaklık",
+    "k": "İletişimli Koruyucu Kulaklık",
+    "s": "EN 352-1 / EN 352-4 / EN 352-6",
+    "a": "Gürültülü işlerde işitme koruması sağlarken seviyeye bağlı ortam sesi ve ekip içi iletişim için kullanılır.",
+    "i": "ns4",
+    "x": 228,
+    "l": "https://www.nidasafety.com/products/3m-peltor-ws-protac-xpi-bas-bantli-bluetooth-kulaklik-snr-33-db?variant=55941840765096"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Halat Kılavuzlu Düşüş Durdurucu",
+    "s": "EN 353-2 / EN 12841",
+    "a": "Üreticinin belirttiği uyumlu halat ve bağlantı düzeninde, esnek ankraj hattı üzerinde ilerler ve düşüş anında kilitlenir.",
+    "i": "ns5",
+    "x": 229,
+    "l": "https://www.nidasafety.com/products/delta-plus-an066a-cameleon-enerji-emicili-kayan-dusus-durdurucu"
+  },
+  {
+    "t": "Maske",
+    "k": "AX P3 Gaz ve Partikül Filtresi",
+    "s": "EN 14387 – AX P3",
+    "a": "Belirtilen düşük kaynama noktalı organik buharlar ve partiküller için uyumlu tam yüz maskesiyle kullanılır. AX filtresi tekrar kullanılmaz.",
+    "i": "ns6",
+    "x": 230,
+    "l": "https://www.nidasafety.com/products/3m-6098-ax-p3-filtre-2-cift"
+  },
+  {
+    "t": "Maske",
+    "k": "Çoklu Gaz, Cıva ve Partikül Filtresi",
+    "s": "EN 14387 – A2B2E2K2HgP3 R",
+    "a": "Belirtilen gaz ve buhar grupları, cıva buharı ve partiküller için uyumlu tam yüz maskesiyle kullanılır. Cıvaya özel kullanım sınırına uyulur.",
+    "i": "ns7",
+    "x": 231,
+    "l": "https://www.nidasafety.com/products/3m-6099-a2b2e2k2hgp3-formaldehit-asit-amonyak-gaz-buhar-ve-partikul-filtresi-2li-paket"
+  },
+  {
+    "t": "Maske",
+    "k": "Formaldehit ve Organik Buhar Filtresi",
+    "s": "EN 14387 – A1 + Formaldehit",
+    "a": "Uyumlu maskeyle, ürünün belirttiği organik buharlar ve formaldehit için kullanılır. Tek başına partikül filtresi değildir.",
+    "i": "ns8",
+    "x": 232,
+    "l": "https://www.nidasafety.com/products/3m-6075-gaz-ve-buhar-filtresi-a1-formaldehit-filtresi-2-li"
   }
 ]
