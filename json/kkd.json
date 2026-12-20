@@ -862,5 +862,41 @@
     "i": "ns8",
     "x": 232,
     "l": "https://www.nidasafety.com/products/3m-6075-gaz-ve-buhar-filtresi-a1-formaldehit-filtresi-2-li"
+  },
+  {
+    "t": "Maske",
+    "k": "Motorlu Solunum Cihazı",
+    "s": "EN 12941 – TH2P",
+    "a": "Bataryalı ünite, ortam havasını partikül filtresinden geçirerek başlığa verir. Gaz veya buhar koruması sağlamaz; oksijen yetersiz ortamlarda kullanılmaz.",
+    "i": "kt0",
+    "x": 233,
+    "l": "https://kkd.com.tr/solunum-seti-motorlu/Urunler/concept-air-baret-ve-hareketli-visor-seti-conceptair-kit-r23chfuvkit"
+  },
+  {
+    "t": "Maske",
+    "k": "Hava Beslemeli Solunum Cihazı",
+    "s": "EN 138 Sınıf 2 / EN 136 Sınıf 3",
+    "a": "Tam yüz maskesine temiz bir kaynaktan hortumla solunabilir hava sağlar. Ortam havasını filtreleyen motorlu cihazdan farklıdır.",
+    "i": "kt1",
+    "x": 234,
+    "l": "https://kkd.com.tr/solunum-seti-motorlu/Urunler/basincli-temiz-hava-sistemi-m26-500-mini-turbine"
+  },
+  {
+    "t": "Siperlik",
+    "k": "Yüz Siperi",
+    "s": "EN 166",
+    "a": "Şeffaf ve çene korumalı siper, yüzü örter. Darbe, sıvı sıçraması veya diğer risklere uygunluğu ürünün tam işaretlemesine göre belirlenir.",
+    "i": "kt2",
+    "x": 235,
+    "l": "https://www.kkd.com.tr/siperlik/Urunler/211046-essafe-yuz-koruyucu-siperlik"
+  },
+  {
+    "t": "Baret",
+    "k": "Dökümcü Bareti",
+    "s": "EN 397 – MM",
+    "a": "Döküm ve sıcak metal işlerinde başı korumak için kullanılır. MM işareti erimiş metal sıçraması testini belirtir; yüz korumasının yerine geçmez.",
+    "i": "kt3",
+    "x": 236,
+    "l": "https://www.kkd.com.tr/baret/Urunler/vulcan-s22wr-vida-ayarli"
   }
 ]
