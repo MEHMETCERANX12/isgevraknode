@@ -898,5 +898,32 @@
     "i": "kt3",
     "x": 236,
     "l": "https://www.kkd.com.tr/baret/Urunler/vulcan-s22wr-vida-ayarli"
+  },
+  {
+    "t": "Kaynak Maskesi",
+    "k": "Kaynak Maskesi",
+    "s": "EN 175 / EN 379",
+    "a": "Kaynak sırasında gözleri ve yüzü korumak için kullanılır. EN 175 maskeyi, EN 379 otomatik kararan filtreyi ifade eder.",
+    "i": "ex0",
+    "x": 237,
+    "l": "https://www.expertkkd.com/urun/ge-1304-colormatic-otomatik-kararan-kaynak-maskesi/"
+  },
+  {
+    "t": "Yüz Siperi",
+    "k": "Tel Örgü Yüz Siperi",
+    "s": "EN 1731",
+    "a": "Uygun taşıyıcıyla birlikte fırlayan parçacıklara karşı yüzü korumak için kullanılır; sıvı sıçramalarına veya kaynak ışınına karşı kullanılmaz.",
+    "i": "ex1",
+    "x": 238,
+    "l": "https://www.expertkkd.com/urun/ge-1253-ithal-tel-orgu-vizor/"
+  },
+  {
+    "t": "Yüz Siperi",
+    "k": "Elektrik Arkı Koruyucu Yüz Siperi",
+    "s": "EN 166 / GS-ET-29",
+    "a": "Uyumlu baret, braket ve çenelikle elektrik arkının ısıl etkilerine karşı yüzü korumak için kullanılır; elektrik çarpmasına karşı yalıtım sağlamaz.",
+    "i": "ex2",
+    "x": 239,
+    "l": "https://www.expertkkd.com/urun/ge-4540-blue-eagle-fca8cl-elektrik-ark-koruyucu-vizor-takimi/"
   }
 ]
