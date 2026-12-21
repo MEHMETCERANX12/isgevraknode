@@ -925,5 +925,77 @@
     "i": "ex2",
     "x": 239,
     "l": "https://www.expertkkd.com/urun/ge-4540-blue-eagle-fca8cl-elektrik-ark-koruyucu-vizor-takimi/"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "İş Çizmesi",
+    "s": "EN ISO 20347 – O4",
+    "a": "Islak iş alanlarında kullanılan polimer iş çizmesidir. O4, koruyucu burunlu S4 sınıfıyla aynı değildir.",
+    "i": "km0",
+    "x": 240,
+    "l": "https://www.kkdmarketim.com/urun/swolx-pubotec-xl-100-o4-kaymaya-direncli-su-gecirmez-cizme"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "Kaynakçı Botu",
+    "s": "EN ISO 20349-2:2017 – WG",
+    "a": "Kaynak ve benzeri işlerde erimiş metal sıçramalarına karşı ayakları korumak için kullanılır. WG, dökümhane için Al veya Fe işaretinin yerine geçmez.",
+    "i": "km1",
+    "x": 241,
+    "l": "https://www.kkdmarketim.com/urun/heckel-macsole-1-0-wld-low-dokum-kaynakci-is-botu"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Kaynakçı Eldiveni",
+    "s": "EN 12477 Tip B",
+    "a": "TIG kaynağı gibi el becerisi ve hassas tutuş gerektiren kaynak işlerinde elleri korumak için kullanılır.",
+    "i": "km2",
+    "x": 242,
+    "l": "https://www.kkdmarketim.com/urun/ansell-activarmr-43-217-isiya-dayanimli-is-eldiveni"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Elektrik Yalıtımlı Eldiven",
+    "s": "EN 60903:2003 Sınıf 4",
+    "a": "Elektrik işlerinde elleri elektrik çarpmasına karşı korumak için kullanılır. Uygun yalıtım sınıfı, tesisin çalışma gerilimine göre seçilir.",
+    "i": "km3",
+    "x": 243,
+    "l": "https://www.kkdmarketim.com/urun/ansell-activarmr-elektrik-koruma-sinifi-4-rig418-is-eldiveni"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Elektrik Arkı Koruyucu Elbise",
+    "s": "IEC 61482-2 / EN 61482-1-2 Sınıf 2",
+    "a": "Elektrik arkının ısıl etkilerine karşı gövdeyi, kolları ve bacakları korumak için kullanılır. Elektrik çarpmasına karşı yalıtım sağlamaz.",
+    "i": "km4",
+    "x": 244,
+    "l": "https://www.kkdmarketim.com/urun/elektrik-ark-elbisesi-g2l-arc-a-class-2"
+  },
+  {
+    "t": "Maske",
+    "k": "Başlıklı Tüplü Kaçış Solunum Seti",
+    "s": "EN 1146",
+    "a": "Dumanlı veya solunuma elverişsiz ortamdan kaçışta başlığa tüpten solunum havası sağlar. Müdahale veya çalışma için kullanılmaz.",
+    "i": "km5",
+    "x": 245,
+    "l": "https://www.kkdmarketim.com/urun/drager-saver-cf-15-duman-kacis-seti-temiz-hava-silindirli"
+  },
+  {
+    "t": "Maske",
+    "k": "Maskeli Tüplü Kaçış Solunum Seti",
+    "s": "EN 402",
+    "a": "Solunuma elverişsiz ortamdan acil kaçış sırasında maskeye tüpten solunum havası sağlar. EN 402 kapsamındaki kaçış konfigürasyonu müdahale için kullanılmaz.",
+    "i": "km6",
+    "x": 246,
+    "l": "https://www.kkdmarketim.com/urun/drager-pas-colt-temiz-hava-silindirli-solunum-seti-kacis-unitesi"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Orman İtfaiyeci Elbisesi",
+    "s": "EN 15614 / EN 469:2020",
+    "a": "İtfaiye çalışmalarında gövdeyi, kolları ve bacakları alev ve ısıya karşı korumak için kullanılır. EN 15614, ürün sayfasında belirtilen eski orman yangını standardıdır.",
+    "i": "km7",
+    "x": 247,
+    "l": "https://www.kkdmarketim.com/urun/tesafire-fighter-suit-0010"
   }
 ]
