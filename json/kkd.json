@@ -1015,5 +1015,230 @@
     "i": "hb1",
     "x": 249,
     "l": "https://hirdavatbulurum.com/urun/max-safety-pucut3-kesilmez-eldiven-no9"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "Suya Dayanıklı İş Botu",
+    "s": "EN ISO 20345 – S7",
+    "a": "Islak çalışma alanlarında koruyucu burun, metal delinmeye dirençli ara taban ve komple ayakkabının su direnci özelliklerini bir arada sağlar.",
+    "i": "pp0",
+    "x": 250,
+    "l": "https://www.propazar.com/uvex-68632-macsole-mid-cut-siyah-is-botu-s7-stx-pu/ru"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "Suya Dayanıklı İş Ayakkabısı",
+    "s": "EN ISO 20345:2022 – S7L",
+    "a": "Islak saha çalışmalarında ayak parmaklarını darbe ve sıkışmaya, tabandan delinmeye ve ayakkabının bütününden su nüfuziyetine karşı korur; PL tipi metal olmayan ara tabana sahiptir.",
+    "i": "pp1",
+    "x": 251,
+    "l": "https://www.propazar.com/heckel-macexpedition-30-boa-s7l-is-ayakkabisi"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Kimyasal Koruyucu Eldiven",
+    "s": "EN ISO 374-1:2016 Tip B JKT",
+    "a": "Belirtilen test kimyasallarıyla temas riski bulunan işlerde kullanılır. Kimyasalın türü, konsantrasyonu ve temas süresi dikkate alınmalıdır.",
+    "i": "pp2",
+    "x": 252,
+    "l": "https://www.propazar.com/ansell-alphatec-37-310-lateks-icermeyen-eldiven"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Tek Kullanımlık Kimyasal ve Biyolojik Koruyucu Eldiven",
+    "s": "EN ISO 374-1:2016 Tip C / EN ISO 374-5:2016 VIRUS",
+    "a": "Belirtilen kimyasallar ve mikroorganizmalara karşı sınırlı bariyer sağlar; kesici-delici aletlere karşı koruyucu eldiven yerine kullanılmaz.",
+    "i": "pp3",
+    "x": 253,
+    "l": "https://www.propazar.com/asap-x-tra-thick-nitrile-ekstra-kalin-mavi-nitril-100lu-muayene-eldiveni"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Pestisit Koruyucu Eldiven",
+    "s": "ISO 18889:2019 G2 / EN ISO 374-1 Tip A AJKOPT / EN ISO 374-5",
+    "a": "Tarım ilacı hazırlama ve uygulama işlerinde ürün talimatları ve kimyasal uygunluk değerlendirmesine göre elleri korumak için kullanılır.",
+    "i": "pp4",
+    "x": 254,
+    "l": "https://www.propazar.com/mapa-ultranitril-492-kimyasal-direncli-nitril-eldiven"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Tarımsal Yeniden Giriş Eldiveni",
+    "s": "ISO 18889:2019 GR / EN 388 – 4121A",
+    "a": "Pestisit uygulaması sonrasında izin verilen yeniden giriş çalışmalarında temas riskini azaltır; pestisit karıştırma ve uygulama eldiveni yerine kullanılmaz.",
+    "i": "pp5",
+    "x": 255,
+    "l": "https://www.propazar.com/mapa-526-ultrane-grip-proof-tutus-kabiliyetli-eldiven"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Elektrik Yalıtımlı Eldiven",
+    "s": "EN 60903:2003 Sınıf 0",
+    "a": "Elektrik işlerinde sınıfın izin verdiği çalışma geriliminde yalıtım sağlar; ekipman seçimi yetkili kişi tarafından çalışma gerilimine ve riske göre yapılır.",
+    "i": "pp6",
+    "x": 256,
+    "l": "https://www.propazar.com/uvex-60840-power-protect-v1000-elektrikci-eldiveni"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Elektrik Yalıtımlı Eldiven",
+    "s": "EN 60903:2003 Sınıf 1",
+    "a": "Elektrik işlerinde sınıfın izin verdiği çalışma geriliminde yalıtım sağlar; ekipman seçimi yetkili kişi tarafından çalışma gerilimine ve riske göre yapılır.",
+    "i": "pp7",
+    "x": 257,
+    "l": "https://www.propazar.com/starline-linepro-class-1-7500v-ac-elektrik-direncli-eldiven"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Elektrik Yalıtımlı Eldiven",
+    "s": "EN 60903:2003 Sınıf 2",
+    "a": "Elektrik işlerinde sınıfın izin verdiği çalışma geriliminde yalıtım sağlar; ekipman seçimi yetkili kişi tarafından çalışma gerilimine ve riske göre yapılır.",
+    "i": "pp8",
+    "x": 258,
+    "l": "https://www.propazar.com/starline-linepro-class-2-17000v-ac-elektrik-direncli-eldiven"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Elektrik Yalıtımlı Eldiven",
+    "s": "EN 60903:2003 Sınıf 3",
+    "a": "Elektrik işlerinde sınıfın izin verdiği çalışma geriliminde yalıtım sağlar; ekipman seçimi yetkili kişi tarafından çalışma gerilimine ve riske göre yapılır.",
+    "i": "pp9",
+    "x": 259,
+    "l": "https://www.propazar.com/elektrikci-eldiveni-class-3-26500-volt"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Yüksek Isıya Dayanıklı Eldiven",
+    "s": "EN 407:2004 – 443321 / EN 388 – 3243X",
+    "a": "Yüksek sıcaklıktaki parçalarla yapılan işlerde temas ısısı seviyesi 4 kapsamında koruma sağlar; 500°C laboratuvar test değeri güvenli tutuş süresi anlamına gelmez.",
+    "i": "pp10",
+    "x": 260,
+    "l": "https://www.propazar.com/starline-c2agp18tk-500c-aramid-isi-eldiveni"
+  },
+  {
+    "t": "Maske",
+    "k": "Motorlu Yarım Yüz Maskesi",
+    "s": "EN 12942 – TM3P R SL",
+    "a": "Uyumlu partikül filtresiyle ortam havasını motor desteğiyle filtreler; gaz ve buhar koruması ya da oksijen beslemesi sağlamaz.",
+    "i": "pp11",
+    "x": 261,
+    "l": "https://www.propazar.com/airbliss-maasc-p3-filtreli-motorlu-yarim-yuz-maskesi"
+  },
+  {
+    "t": "Maske",
+    "k": "Motorlu Solunum Cihazı",
+    "s": "EN 12941 – TH3",
+    "a": "Uyumlu başlık ve partikül filtresiyle ortam havasını filtreleyerek kullanıcıya iletir; oksijen yetersizliği bulunan ortamlarda kullanılmaz.",
+    "i": "pp12",
+    "x": 262,
+    "l": "https://www.propazar.com/basic-solunum-cihazi"
+  },
+  {
+    "t": "Maske",
+    "k": "Filtreli Yangın Kaçış Başlığı",
+    "s": "EN 403:2004 Sınıf S",
+    "a": "Yangın sırasında belirli duman ve gazlara karşı yalnızca acil tahliye amacıyla kullanılır; oksijen sağlamaz ve yangına müdahale cihazı değildir.",
+    "i": "pp13",
+    "x": 263,
+    "l": "https://www.propazar.com/sekur-escape-15-dakika-filtreli-yangin-kacis-maskesi"
+  },
+  {
+    "t": "Dizlik",
+    "k": "Koruyucu Dizlik",
+    "s": "EN 14404",
+    "a": "Diz çökerek gerçekleştirilen montaj, döşeme ve bakım çalışmalarında dizleri sert zeminden ve basınçtan kaynaklanan risklere karşı korumak için kullanılır.",
+    "i": "pp14",
+    "x": 264,
+    "l": "https://www.propazar.com/starline-dk-32-koruyucu-dizlik"
+  },
+  {
+    "t": "Can Yeleği",
+    "k": "Can Yeleği",
+    "s": "EN ISO 12402-4 – 100 N",
+    "a": "Kıyıya yakın sularda suya düşme ve boğulma riskinin bulunduğu çalışmalarda kullanıcının suda yüzdürülmesine yardımcı olur; risk ve beden ölçüsüne göre seçilir.",
+    "i": "pp15",
+    "x": 265,
+    "l": "https://www.propazar.com/vest-100-100n-yetiskin-can-yelegi"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Motorlu Testere Koruyucu KKD Seti",
+    "s": "EN 381-5 Sınıf 1 / EN 381-7 / EN 17249 Sınıf 2",
+    "a": "Motorlu testere çalışmalarında setin pantolonu, eldiveni ve çizmesi ayrı standartlarda koruma sağlar. Ürün sayfasında eski EN 381 işaretleri belirtilmiştir.",
+    "i": "pp16",
+    "x": 266,
+    "l": "https://www.propazar.com/831100-protek-forestar-kesilmeye-dayanikli-elbiseler"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Kurtarma Tripodu ve Vinci",
+    "s": "EN 795 Sınıf B / EN 1496:2006 Sınıf A",
+    "a": "Kapalı alanlardan personelin uygun ve planlanmış kurtarma sistemiyle yukarı alınması amacıyla kullanılır; eğitimli kurtarma ekibi ve uyumlu ankraj gerekir.",
+    "i": "pp17",
+    "x": 267,
+    "l": "https://www.propazar.com/eks-335-10ft-viraj-tripod-ve-vinc-seti"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Kurtarma Emniyet Kemeri",
+    "s": "EN 361 / EN 358 / EN 813 / EN 12277 / EN 1497",
+    "a": "Düşüş durdurma, konumlandırma, iple erişim ve kurtarma çalışmalarında amacına uygun bağlantı noktalarıyla kullanılır.",
+    "i": "pp18",
+    "x": 268,
+    "l": "https://www.propazar.com/kaya-safety-power-industry-emniyet-kemeri"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Düşük Uzamalı Halat",
+    "s": "EN 1891:1998 Tip A",
+    "a": "Uygun halatlı erişim ve kurtarma sistemlerinde çalışma veya güvenlik hattı olarak kullanılır; tek başına düşüş durdurucu değildir.",
+    "i": "pp19",
+    "x": 269,
+    "l": "https://www.propazar.com/statik-11-statik-halat-11-mm-kirmizi-beyaz"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Kilitli Makara ve Halat Tutucu",
+    "s": "EN 12278 / EN 567 / EN 12841:2006 Tip B",
+    "a": "İple erişim ve kurtarma sistemlerinde yükün geri kaçmasını sınırlamak ve uygun çalışma hattında yükselmeyi desteklemek için kullanılır; bağımsız düşüş durdurucu değildir.",
+    "i": "pp20",
+    "x": 270,
+    "l": "https://www.propazar.com/camp-3185-turbolock-kilitli-makara"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Görünürlüğü Artırılmış Koruyucu Kaban",
+    "s": "EN 17353:2020 Tip B3",
+    "a": "Orta riskli çalışma ortamlarında düşük ışık altında kullanıcının fark edilmesini destekler; yüksek riskli alanlarda gerekli EN ISO 20471 sınıfının yerine kullanılmaz.",
+    "i": "pp21",
+    "x": 271,
+    "l": "https://www.propazar.com/electpro-multicoat-40-b3-gri-reflektifli-kaban"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Reflektörlü İkaz Yeleği",
+    "s": "EN ISO 20471 Sınıf 1",
+    "a": "Uygun risk düzeyindeki çalışma alanlarında kullanıcının görünürlüğünü artırır; daha yüksek sınıf gereken işlerde tek başına yeterli değildir.",
+    "i": "pp22",
+    "x": 272,
+    "l": "https://www.propazar.com/uvex-17322-protection-active-flash-led-isikli-ikaz-yelegi"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Reflektörlü İkaz Yeleği",
+    "s": "EN ISO 20471 Sınıf 2",
+    "a": "Araç ve iş makineleriyle etkileşim bulunan uygun çalışma ortamlarında çalışanın görünürlüğünü artırmak için kullanılır; koruma sınıfı risk değerlendirmesine göre seçilir.",
+    "i": "pp23",
+    "x": 273,
+    "l": "https://www.propazar.com/uvex-17324-protection-active-flash-led-isikli-ikaz-yelegi-turuncu"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Kaynakçı İş Elbisesi",
+    "s": "EN ISO 11611 Sınıf 1 / EN ISO 11612 / EN 1149-5",
+    "a": "Daha düşük sıçrama ve radyan ısı düzeyi bulunan kaynak işlerinde uygun koşullarda gövde, kol ve bacakları korur; sınıf 2 gerektiren ağır işler için seçilmemelidir.",
+    "i": "pp24",
+    "x": 274,
+    "l": "https://www.propazar.com/fyrtex-worker-antistatik-alev-almaz-elbise-g1l-cvc-275"
   }
 ]
