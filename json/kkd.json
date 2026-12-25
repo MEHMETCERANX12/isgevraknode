@@ -1240,5 +1240,113 @@
     "i": "pp24",
     "x": 274,
     "l": "https://www.propazar.com/fyrtex-worker-antistatik-alev-almaz-elbise-g1l-cvc-275"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Kriyojenik Koruyucu Eldiven",
+    "s": "EN 511 – 131 / EN 407:2020 – X2XXXX / EN 388 – 2122X / EN ISO 21420",
+    "a": "Kriyojenik sıvı sıçramaları ve çok soğuk parçalarla çalışmalarda ellerin korunmasına yardımcı olur; eldiveni kriyojenik sıvıya daldırmak için kullanılmaz.",
+    "i": "es0",
+    "x": 275,
+    "l": "https://www.entegresafety.com/urun/starline-cryolite-hp-kriyojenik-soguk-is-eldiveni-250-isi-direncli-2829"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Metal Örgü Koruyucu Önlük",
+    "s": "EN 13998",
+    "a": "Et işleme ve elle kullanılan bıçaklarla yapılan kesim işlerinde gövdeyi kesilme ve batma risklerine karşı korumak için kullanılır; diğer vücut bölgeleri ayrıca korunmalıdır.",
+    "i": "es1",
+    "x": 276,
+    "l": "https://www.entegresafety.com/urun/metal-orgu-halka-capi-7mm-80x55cm-paslanmaz-celik-onluk-adet-en-1082-1-starline-2053-s-80-metal-orgu-halka-capi-7mm-80x55cm-p-3759"
+  },
+  {
+    "t": "Maske",
+    "k": "Organik Gaz ve Buhar Filtresi",
+    "s": "EN 14387 – A1",
+    "a": "Kaynama noktası 65°C'nin üzerindeki uygun organik gaz ve buharlara karşı, uyumlu solunum maskesiyle kullanılır. Partikül ve oksijen yetersizliği için koruma sağlamaz.",
+    "i": "es2",
+    "x": 277,
+    "l": "https://www.entegresafety.com/urun/maske-filtresi-a1"
+  },
+  {
+    "t": "Maske",
+    "k": "Organik Gaz ve Buhar Filtresi",
+    "s": "EN 14387 – A2 / EN 148-1",
+    "a": "Kaynama noktası 65°C'nin üzerindeki uygun organik gaz ve buharlara karşı sınıf 2 filtre kapasitesi sağlar; uyumlu dişli bağlantılı maskeyle kullanılır. Oksijen yetersizliğinde kullanılmaz.",
+    "i": "es3",
+    "x": 278,
+    "l": "https://www.entegresafety.com/urun/starline-t10-a2-maske-filtresi"
+  },
+  {
+    "t": "Maske",
+    "k": "Gaz ve Buhar Filtresi",
+    "s": "EN 14387 – ABE1",
+    "a": "Uygun organik buhar, inorganik gaz ve asit gazlarına karşı uyumlu maskeyle kullanılır; amonyak, partikül ve oksijen yetersizliği için koruma sağlamaz.",
+    "i": "es4",
+    "x": 279,
+    "l": "https://www.entegresafety.com/urun/3m-6057-abe1-organik-inorganil-asit-gaz-filtresi-2li-paket"
+  },
+  {
+    "t": "Maske",
+    "k": "Çoklu Gaz ve Buhar Filtresi",
+    "s": "EN 14387 – ABEK2 / EN 148-1",
+    "a": "Filtre tiplerinin kapsadığı organik, inorganik, asit gazları ve amonyak için sınıf 2 kapasiteli dişli filtre; partikül filtresi değildir, oksijen yetersizliğinde kullanılmaz.",
+    "i": "es5",
+    "x": 280,
+    "l": "https://www.entegresafety.com/urun/starline-t14-abek2-maske-filtresi"
+  },
+  {
+    "t": "Maske",
+    "k": "Organik Gaz ve Partikül Filtresi",
+    "s": "EN 14387 – A2 / EN 143 – P3 / EN 148-1",
+    "a": "Uygun organik gaz ve buharlarla birlikte partiküllere karşı, üreticinin belirttiği uyumlu tam yüz maskeleriyle kullanılır; oksijen yetersizliğine karşı korumaz.",
+    "i": "es6",
+    "x": 281,
+    "l": "https://www.entegresafety.com/urun/delta-plus-m900-a2p3-a2p3-tam-yuz-maskeler-icin-a2p3-filtre-4-lu-paket-4696"
+  },
+  {
+    "t": "Maske",
+    "k": "Çoklu Gaz ve Partikül Filtresi",
+    "s": "EN 14387 – ABEK2 P3 R",
+    "a": "Belirtilen gaz ve buhar grupları ile partiküllere karşı uyumlu solunum maskesiyle kullanılır; cıva, oksijen yetersizliği ve filtre kapsamı dışındaki maddeler için kullanılmaz.",
+    "i": "es7",
+    "x": 282,
+    "l": "https://www.entegresafety.com/urun/starline-b213-abek2p3r-maske-filtresi"
+  },
+  {
+    "t": "Yüz Siperi",
+    "k": "Erimiş Metal Sıçramalarına Karşı Vizör",
+    "s": "EN 166 – 1 BT 9",
+    "a": "Erimiş metal ve sıcak katı parçacık risklerine karşı uygun başlık ve vizör sistemiyle birlikte kullanılır; yalnız lens işaretlemesi tüm yüz koruyucu düzeneğin uygunluğunu göstermez.",
+    "i": "es8",
+    "x": 283,
+    "l": "https://www.entegresafety.com/urun/starline-ys-55a-g-fume-yuz-siper-vizoru"
+  },
+  {
+    "t": "Yüz Siperi",
+    "k": "Elektrik Arkı Koruyucu Yüz Siperi",
+    "s": "EN 166 / GS-ET-29 / ASTM F2178-12 – 14 cal/cm²",
+    "a": "Elektrik arkının ısıl etkilerine karşı uygun baş ve yüz koruyucu sistemle kullanılır. Ark enerji değeri risk değerlendirmesine göre seçilmeli; elektrik çarpmasına karşı yalıtım olarak kullanılmamalıdır.",
+    "i": "es9",
+    "x": 284,
+    "l": "https://www.entegresafety.com/urun/delta-plus-visorflash2-yesil-elektrik-ark-ve-termal-risklere-karsi-korumali-vizor-4730"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "Elektrik Tehlikesine Karşı İş Ayakkabısı",
+    "s": "EN ISO 20345:2011 – SB / ASTM F2413-18",
+    "a": "Elektriksel tehlike bulunan çalışma alanlarında ek ayak koruması için kullanılır; satıcının belirttiği 18 kV deney gerilimi izin verilen çalışma gerilimi değildir ve EN 50321-1 yalıtım sınıfının yerine geçmez.",
+    "i": "es10",
+    "x": 285,
+    "l": "https://www.entegresafety.com/urun/toworkfor-ohm-sb-p-src-wr-wru-hro-elektrikci-is-ayakkabisi-42"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Erimiş Demir Sıçramalarına Karşı Koruyucu Ceket",
+    "s": "EN ISO 11612 – A1 A2 B1 C1 E3 F1 / EN 61482-2 APC 1 / EN 1149-5",
+    "a": "Erimiş demir sıçraması, ısı ve alev risklerinde uygun tamamlayıcı koruyucu giysilerle kullanılır. E3 performansı erimiş demir içindir; elektrik arkının ısıl etkilerine karşı APC 1 koruması da belirtilmiştir.",
+    "i": "es11",
+    "x": 286,
+    "l": "https://www.entegresafety.com/urun/delta-plus-maive2-evolution-alev-almaz-teknik-ceket-4540"
   }
 ]
