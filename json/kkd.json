@@ -1357,5 +1357,86 @@
     "i": "bm0",
     "x": 287,
     "l": "https://www.baymax.com.tr/team/max-15"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "İğne Batmasına Dirençli Eldiven",
+    "s": "EN 388:2016 – 4X44F",
+    "a": "Kesici ve delici atıkların güvenli şekilde toplanması ve ayrıştırılması sırasında avuç içindeki özel takviye, iğne batması ve kesilme riskini azaltır. EN 388 tek başına enjeksiyon iğnesi direncini göstermez; eldiven sıvı ve biyolojik ajan bariyeri yerine geçmez.",
+    "i": "te0",
+    "x": 288,
+    "l": "https://www.tamekipman.com/urun-detaylari/hexarmor-sharpsmaster-ii-9014/"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "İğne Batmasına Dirençli Kolluk",
+    "s": "EN 388:2016 – 4X11F",
+    "a": "Kesici ve delici cisimlerle temas riski bulunan işlerde ön kolun takviyeli bölgesini iğne batması ve kesilmeye karşı korumak için uygun eldivenle birlikte kullanılır. Sıvı ve biyolojik ajanlara karşı bariyer değildir.",
+    "i": "te1",
+    "x": 289,
+    "l": "https://www.tamekipman.com/urun-detaylari/hexarmor-ag8tw-8/"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Basınçlı Sıvı Enjeksiyonuna Dirençli Eldiven",
+    "s": "EN 388:2016 – 4X43F",
+    "a": "Hidrolik sistemlerde basınçlı sıvı enjeksiyonu ve delinme riskine karşı avuç içinde özel takviye bulunan eldivendir. Üreticinin test koşulları güvenli çalışma basıncı değildir; basınç boşaltılmadan müdahale edilmez ve kaçak elle aranmaz. EN 388 kodu tek başına sıvı enjeksiyonu direncini göstermez.",
+    "i": "te2",
+    "x": 290,
+    "l": "https://www.tamekipman.com/urun-detaylari/hexarmor-pointguard-ultra-9032/"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Gaz Geçirmez Kimyasal Koruyucu Tulum (Tip 1a)",
+    "s": "EN 943-1 / EN 943-2 – Tip 1a-ET",
+    "a": "Gaz, sıvı, aerosol ve katı kimyasal maddelere karşı acil müdahale ekiplerince kullanılır. Bağımsız solunum cihazı tulumun içinde taşınır. Maddenin kimyasal uyumluluğu, giysinin sızdırmazlığı ve kullanım koşulları değerlendirilmelidir.",
+    "i": "te3",
+    "x": 291,
+    "l": "https://www.tamekipman.com/urun-detaylari/drager-cps-7900/"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Gaz Geçirmez Kimyasal Koruyucu Tulum (Tip 1b)",
+    "s": "EN 943-1 / EN 943-2 – Tip 1b-ET",
+    "a": "Gaz, sıvı, aerosol ve katı kimyasal maddelere karşı acil müdahale ekiplerince kullanılır. Bağımsız solunum cihazı tulumun dışında taşınır. Kimyasal uyumluluk, yüz maskesi bağlantısı ve sızdırmazlık kontrol edilmelidir.",
+    "i": "te4",
+    "x": 292,
+    "l": "https://www.tamekipman.com/urun-detaylari/drager-cps-7800/"
+  },
+  {
+    "t": "Maske",
+    "k": "Pozitif Basınçlı Tam Yüz Maskesi",
+    "s": "EN 136:1998 Sınıf III / EN 14593-1:2005 (uyumlu hava hatlı sistemle)",
+    "a": "Uygun pozitif basınçlı solunum cihazıyla kullanılan tam yüz maskesidir. EN 14593-1 işaretlemesi uyumlu basınçlı hava hattı sistemiyle birlikte geçerlidir; tek başına maske solunum havası sağlamaz.",
+    "i": "te5",
+    "x": 293,
+    "l": "https://www.tamekipman.com/urun-detaylari/3m-scott-promask-pozitif-basincli-yuz-maskesi/"
+  },
+  {
+    "t": "Maske",
+    "k": "Filtreli Endüstriyel Kaçış Başlığı",
+    "s": "DIN 58647-7 / EN 14387:2004 – ABEK P3 (filtre)",
+    "a": "Toksik endüstriyel gaz, buhar ve partikül tehlikesinden acil tahliyede, uygun filtre kapsamı ve yeterli ortam oksijeni bulunduğunda kullanılır. Oksijen sağlamaz; müdahale veya rutin çalışma amacıyla kullanılmaz.",
+    "i": "te6",
+    "x": 294,
+    "l": "https://www.tamekipman.com/urun-detaylari/drager-parat-4700/"
+  },
+  {
+    "t": "Kulaklık",
+    "k": "Metal Dedektörüyle Algılanabilir Kulak Tıkacı",
+    "s": "EN 352-2",
+    "a": "Gıda üretimi gibi yabancı madde kontaminasyonu riski bulunan gürültülü işlerde kullanılır. Metal bilyalı yapısı kaybolan tıkacın algılanmasını kolaylaştırır; uygun gürültü azaltımı ve tesisin dedektör sistemiyle uyumu kontrol edilmelidir.",
+    "i": "te7",
+    "x": 295,
+    "l": "https://www.tamekipman.com/urun-detaylari/uvex-whisper-detec/"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Taşınabilir Profil Ankrajı",
+    "s": "EN 795 Tip B",
+    "a": "Uygun ve yeterli dayanımı olan çelik kirişlere geçici bağlantı noktası oluşturmak için düşüş koruma sistemiyle birlikte kullanılır. Kiriş uygunluğu ve bağlantı konfigürasyonu üretici talimatlarına göre kontrol edilmelidir.",
+    "i": "te8",
+    "x": 296,
+    "l": "https://www.tamekipman.com/urun-detaylari/3m-dbi-sala-profil-sabit-ankraj-2108412/"
   }
 ]
