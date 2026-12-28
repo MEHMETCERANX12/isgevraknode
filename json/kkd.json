@@ -1438,5 +1438,104 @@
     "i": "te8",
     "x": 296,
     "l": "https://www.tamekipman.com/urun-detaylari/3m-dbi-sala-profil-sabit-ankraj-2108412/"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Sabit Dikey Yaşam Hattı",
+    "s": "EN 353-1:2014+A1:2017",
+    "a": "Sabit merdiven, kule ve baca gibi dikey erişimlerde, rijit kılavuz hattı ve buna uygun düşüş durdurucu (bu modelde SRG-1 A) ile düşüşü durdurmak için kullanılır. Sistemin bileşenleri birbiriyle uyumlu olmalıdır.",
+    "i": "li0",
+    "x": 297,
+    "l": "https://www.linaisg.com.tr/rvl-125-dikey-yasam-hatti-halat-tutucu-ustunde-sok-emicili"
+  },
+  {
+    "t": "Baret",
+    "k": "Orman Yangını ve Teknik Kurtarma Bareti",
+    "s": "EN 443:2008 / EN 16471:2014 / EN 16473:2014",
+    "a": "Yapı ve orman yangınlarında müdahale ile teknik kurtarma görevlerinde başı korumak amacıyla kullanılır. Göreve uygun kask konfigürasyonu ve diğer koruyucu donanımlarla birlikte kullanılır.",
+    "i": "li1",
+    "x": 298,
+    "l": "https://www.linaisg.com.tr/draeger-hps-7000-itfaiyeci-bareti-aluminize-kirmizi-standart"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Sabit Yatay Yaşam Hattı",
+    "s": "EN 795:2012 Tip C / CEN/TS 16415:2013 Tip C",
+    "a": "Çatı, platform ve benzeri alanlarda esnek yatay ankraj hattı boyunca uygun düşüş koruma sistemine bağlı hareket etmek için kullanılır. Yapıya kalıcı olarak kurulan sistemin tasarımı, montajı ve kullanıcı kapasitesi kontrol edilmelidir.",
+    "i": "li2",
+    "x": 299,
+    "l": "https://www.linaisg.com.tr/pearl-yatay-yasam-hatti"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Raylı Yatay Yaşam Hattı",
+    "s": "EN 795 Tip D / CEN/TS 16415 Tip D",
+    "a": "Sabit rijit ray üzerinde uyumlu şaryo ile yatay hareket sırasında düşüş koruması sağlar. Araç üstü çalışma, bakım platformları ve hangar gibi alanlarda, yapıya uygun projelendirilmiş sistemle kullanılır.",
+    "i": "li3",
+    "x": 300,
+    "l": "https://www.linaisg.com.tr/orient-rayli-yatay-yasam-hatti"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Kurtarma Üçgeni",
+    "s": "EN 1498:2006 Sınıf B / EN 1497:2007",
+    "a": "Kapalı alan veya yüksekte kurtarmada kazazedeyi oturur pozisyonda destekleyerek uygun kaldırma veya tahliye sistemiyle taşımak için kullanılır. Rutin çalışma veya düşüş durdurma kemeri yerine kullanılmaz.",
+    "i": "li4",
+    "x": 301,
+    "l": "https://www.linaisg.com.tr/rt-4-kurtarma-ucgeni-omuz-askili"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Elektrik Yalıtımlı Eldiven",
+    "s": "EN 60903:2003 Sınıf 00",
+    "a": "Elektrik çarpmasına karşı ellerin korunmasında, sınıf 00 için en fazla 500 V AC çalışma gerilimine uygun olarak kullanılır. 2.500 V AC test gerilimi çalışma gerilimi değildir; uygunluk, muayene ve diğer koruyucu önlemler kontrol edilmelidir.",
+    "i": "li5",
+    "x": 302,
+    "l": "https://www.linaisg.com.tr/dpl-linepro-class-00-eldiven"
+  },
+  {
+    "t": "İş Eldiveni",
+    "k": "Elektrik Arkı Koruyucu Eldiven",
+    "s": "EN 388 / EN 407 / ASTM F2675",
+    "a": "Elektrik arkının termal etkilerine karşı el koruması sağlar. Bu modelin üretici tarafından bildirilen ATPV değerleri el sırtında 59, avuç içinde 42 cal/cm²'dir. Ark riski değerlendirmesine göre seçilir; elektrik yalıtımlı eldiven yerine geçmez.",
+    "i": "li6",
+    "x": 303,
+    "l": "https://www.linaisg.com.tr/eureka-elektrik-ark-eldiveni-13-4-heat-af-50-standart-10"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "Tarak Kemiği ve Ayak Bileği Korumalı İş Botu",
+    "s": "EN ISO 20345:2022 – S3S M AN",
+    "a": "Ağır malzeme taşınan ve ayak üzerine cisim düşme veya bileğe darbe riski bulunan işlerde koruyucu buruna ilave olarak tarak kemiği (M) ve ayak bileği (AN) koruması sağlar. Elektrik yalıtımlı ayakkabı değildir.",
+    "i": "li7",
+    "x": 304,
+    "l": "https://www.linaisg.com.tr/base-b1628a-t-core-s3s-esd-m-an-hro-ci-hi-lg-sc-fo-sr-metatarsal-korumali-is-botu"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Sabit Ankraj Noktası",
+    "s": "EN 795:2012 Tip A",
+    "a": "Yüksekte çalışma sırasında düşüş koruma sisteminin yapıya bağlanması için kullanılır. Ankraj noktası, uygun taşıyıcı yapıya ve üretici talimatına göre monte edilmelidir; tek başına düşüş durdurucu değildir.",
+    "i": "li8",
+    "x": 305,
+    "l": "https://www.linaisg.com.tr/karam-ankraj-kulagi-12-mm-yerli"
+  },
+  {
+    "t": "Maske",
+    "k": "Tekrar Kullanılabilir Solunum Maskesi FFP3",
+    "s": "EN 149:2001+A1:2009 – FFP3 R D",
+    "a": "Toz ve diğer partiküllere karşı uygun risk değerlendirmesiyle kullanılır. R işareti üretici talimatları dahilinde birden fazla vardiyada kullanıma izin verir; maske hasarlı, kirli veya solunum direnci artmışsa değiştirilir. Gaz ve buharları filtrelemez.",
+    "i": "li9",
+    "x": 306,
+    "l": "https://www.linaisg.com.tr/moldex-3705-ffp3-r-d-ventilli-toz-maskesi"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Isı ve Aleve Dayanıklı Tam Vücut Emniyet Kemeri",
+    "s": "EN 358:1999 / EN 361:2002 / ISO 9150:1988 / ISO 15025:2002",
+    "a": "Kaynak ve sıcak işlerin yüksekte gerçekleştirildiği alanlarda, ısı ve alev etkilerine karşı uygun özellikte düşüş koruma sistemiyle kullanılır. Isı ve alev dayanımı elektrik arkı veya elektrik yalıtımı anlamına gelmez.",
+    "i": "li10",
+    "x": 307,
+    "l": "https://www.linaisg.com.tr/isi-ve-aleve-karsi-dayanikli-emniyet-kemeri"
   }
 ]
