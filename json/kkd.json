@@ -1537,5 +1537,176 @@
     "i": "li10",
     "x": 307,
     "l": "https://www.linaisg.com.tr/isi-ve-aleve-karsi-dayanikli-emniyet-kemeri"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Ölü Yük Ankrajı",
+    "s": "EN 795:2012 Tip E",
+    "a": "Delme veya sabitleme yapılamayan uygun düz yüzeylerde, kendi ağırlığıyla tek kullanıcılı düşüş koruma sistemi için bağlantı noktası sağlar. Yüzey, taşıma kapasitesi ve kullanım sınırları üretici talimatına göre değerlendirilmelidir.",
+    "i": "bt0",
+    "x": 308,
+    "l": "https://www.betais.com.tr/kaya-safety-ankrajlar/kaya-safety-turtle-olu-yuk-ankraji/"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Kontrollü Acil İniş Cihazı",
+    "s": "EN 341:2011 Tip 1 Sınıf A",
+    "a": "Yüksekte acil tahliye sırasında kişinin kontrollü hızla indirilmesi için uygun halat ve ankrajla kullanılır. Kurtarma planı, eğitim, yük ve iniş mesafesi sınırları dikkate alınmalıdır; personel kaldırma cihazı değildir.",
+    "i": "bt1",
+    "x": 309,
+    "l": "https://www.betais.com.tr/kurtarma-ekipmanlari/kaya-safety-favorit-abs-3a-w-kontrollu-inis-ve-tahliye-ekipmani/"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Kaldırma ve İniş Fonksiyonlu Kurtarma Cihazı",
+    "s": "EN 341:2011 Tip 1 Sınıf A/B / EN 1496:2017 Sınıf A",
+    "a": "Askıda kalan çalışanın kurtarılması ve yüksekten kontrollü tahliyesi için kullanılır. Eğitimli kurtarma ekibi, uygun halat ve ankraj ile üreticinin yük ve mesafe sınırları esas alınmalıdır.",
+    "i": "bt2",
+    "x": 310,
+    "l": "https://www.betais.com.tr/kurtarma-ekipmanlari/kaya-safety-abs-3a-wh-kurtarma-ve-kacis-cihazi/"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Kontrollü Halat İniş Aleti",
+    "s": "EN 12841:2006 Tip C",
+    "a": "İple erişim çalışmalarında çalışma halatı üzerinde kontrollü iniş ve konumlanma için kullanılır. Üretici tarafından belirlenen uyumlu halat ve bağımsız emniyet sistemiyle eğitimli kişilerce kullanılmalıdır; tek başına düşüş durdurucu değildir.",
+    "i": "bt3",
+    "x": 311,
+    "l": "https://www.betais.com.tr/cikis-ve-inis-aletleri/kaya-safety-d5-inis-aleti-antipanik-kilitleme-sistemli/"
+  },
+  {
+    "t": "Yüksekte Çalışma",
+    "k": "Kurtarma Kollu Geri Sarımlı Düşüş Durdurucu",
+    "s": "EN 360:2002 / EN 1496:2017",
+    "a": "Kuyu, tank ve diğer kapalı alanlarda düşüşün durdurulması ve gerektiğinde kazazedenin kurtarılması için uygun ankraj veya tripodla kullanılır. Kurtarma fonksiyonu eğitimli personelce, önceden yapılan kurtarma planına ve üretici talimatına göre kullanılmalıdır.",
+    "i": "bt4",
+    "x": 312,
+    "l": "https://www.betais.com.tr/geri-sarimli-dusus-durdurucular/eks332v-20-metre-celik-halatli-kurtarma-kollu-geri-sarimli-dusus-durdurucu/"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "Dökümcü İş Botu",
+    "s": "EN ISO 20349-1:2017+A1:2020 – S3 Al Fe CI HI HRO SRC",
+    "a": "Demir ve alüminyum dökümünde erimiş metal sıçramaları ve ısıl risklere karşı kullanılır. Al ve Fe işaretleri ilgili metal sıçramalarına karşı test edilmiş korumayı belirtir; sıradan kaynakçı veya S3 botu bu korumayı tek başına sağlamaz.",
+    "i": "bt5",
+    "x": 313,
+    "l": "https://www.betais.com.tr/uvex-is-ayakkabilari/uvex-3-foundry-s3-al-fe-ci-hi-hro-src-is-botu/"
+  },
+  {
+    "t": "İş Ayakkabısı",
+    "k": "Suya Dayanıklı Meslek Botu",
+    "s": "EN ISO 20347:2022+A1:2024 – O6",
+    "a": "Yağışlı ve ıslak açık alan çalışmalarında tüm ayakkabının suya dayanım özelliğinden (WR) yararlanmak için kullanılır. O6 koruyucu burun zorunluluğu içermez; darbe ve ezilme riski olan işlerde uygun S sınıfı ayakkabı seçilmelidir.",
+    "i": "bt6",
+    "x": 314,
+    "l": "https://www.betais.com.tr/exena-is-ayakkabilari/exena-everest-20-green-o6-ci-hro-sr-meslek-botu/"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Erimiş Alüminyum Sıçramalarına Karşı Koruyucu Elbise",
+    "s": "EN ISO 11612 – A1 A2 B1 D3 E2 F1",
+    "a": "Dökümhane çalışmalarında ısı, alev ve erimiş metal sıçramalarına karşı uygun tamamlayıcı KKD'lerle kullanılır. D3 alüminyum, E2 demir sıçramasına karşı performans seviyeleridir; tüm metal ve ısı koşullarına uygunluk anlamına gelmez.",
+    "i": "bt7",
+    "x": 315,
+    "l": "https://www.betais.com.tr/yanmaz-kiyafetler/alev-almaz-metal-sicramalara-karsi-koruyucu-elbise-smy10015/"
+  },
+  {
+    "t": "Maske",
+    "k": "Asit Gazı Filtresi",
+    "s": "EN 14387 – E1",
+    "a": "Sülfür dioksit ve uygun asit gazları ile buharlarına karşı uyumlu maskeyle kullanılır. Partikül, diğer gaz türleri veya oksijen yetersizliği için koruma sağlamaz.",
+    "i": "bt8",
+    "x": 316,
+    "l": "https://www.betais.com.tr/gvs-filtreler/gvs-e1-spr516/"
+  },
+  {
+    "t": "Maske",
+    "k": "Organik Buhar ve Asit Gazı Filtresi",
+    "s": "EN 14387 – AE1",
+    "a": "Kaynama noktası 65 °C'nin üzerindeki uygun organik buharlar ile asit gazlarına karşı uyumlu maskeyle kullanılır. Üretici bu modeli AE1 olarak listeler; ayrı partikül koruması ve oksijen beslemesi sağlamaz.",
+    "i": "bt9",
+    "x": 317,
+    "l": "https://www.betais.com.tr/gvs-filtreler/gvs-ae1-spr519-filtre/"
+  },
+  {
+    "t": "Maske",
+    "k": "İnorganik Gaz ve Partikül Filtresi",
+    "s": "EN 14387 – B1P3 R D",
+    "a": "Uygun inorganik gaz ve buharlar ile partiküllere karşı uyumlu maskeyle kullanılır. Karbonmonoksit, filtre kapsamı dışındaki gazlar veya oksijen yetersizliği için uygun değildir.",
+    "i": "bt10",
+    "x": 318,
+    "l": "https://www.betais.com.tr/gvs-filtreler/gvs-b1p3-spr426-filtre/"
+  },
+  {
+    "t": "Maske",
+    "k": "Organik Gaz ve Partikül Filtresi",
+    "s": "EN 14387 – A1P3 R D",
+    "a": "Kaynama noktası 65 °C'nin üzerindeki uygun organik buharlar ile partiküllere karşı uyumlu maskeyle kullanılır. A1 gaz kapasitesi sınırlıdır; konsantrasyon ve kullanım süresi risk değerlendirmesine göre belirlenir, oksijen sağlamaz.",
+    "i": "bt11",
+    "x": 319,
+    "l": "https://www.betais.com.tr/gvs-filtreler/gvs-a1p3-spr341-filtre/"
+  },
+  {
+    "t": "Maske",
+    "k": "Çoklu Gaz ve Partikül Filtresi",
+    "s": "EN 14387 – ABE1P3",
+    "a": "Uygun organik buhar, inorganik gaz, asit gazı ve partiküllere karşı uyumlu maskeyle kullanılır. Amonyak, karbonmonoksit ve oksijen yetersizliği için uygun değildir.",
+    "i": "bt12",
+    "x": 320,
+    "l": "https://www.betais.com.tr/gvs-filtreler/gvs-abe1p3-spr582-filtre/"
+  },
+  {
+    "t": "Maske",
+    "k": "Entegre Filtreli Yarım Yüz Maskesi",
+    "s": "EN 405:2001+A1:2009 – FFA1P2 R D",
+    "a": "Uygun organik buharlar ve partiküllere karşı filtreleri gövdeye entegre yarım yüz maskesidir. Filtreler değiştirilemez; kullanım sınırları ve bütün maskenin değiştirilmesi üretici talimatına göre belirlenir. Oksijen beslemez.",
+    "i": "bt13",
+    "x": 321,
+    "l": "https://www.betais.com.tr/3m-yarim-yuz-maskeleri/3m-4251-organik-gazbuharboyatoz-maskesi/"
+  },
+  {
+    "t": "Maske",
+    "k": "Gözlük Entegre Yarım Yüz Partikül Maskesi",
+    "s": "EN 140 / EN 143 – P3 R D / EN 166",
+    "a": "Toz ve diğer partiküllerin bulunduğu çalışmalarda solunum korumasını göz korumasıyla birleştirir. Tam yüz gaz maskesi değildir; P3 filtresi tek başına gaz ve buharları filtrelemez.",
+    "i": "bt14",
+    "x": 322,
+    "l": "https://www.betais.com.tr/gvs-tam-yuz-maskeleri/gvs-elipse-integra-p3-r-d-gozluklu-tam-yuz-maskesi/"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Kısmi Vücut Kimyasal Koruyucu Önlük (PB 3)",
+    "s": "EN 14605 – Tip PB[3] / EN 14126",
+    "a": "Uygun sıvı kimyasal ve biyolojik risklerde örtülen vücut bölgelerine ek koruma sağlar. Kimyasal geçirgenlik verileri kontrol edilmeli, açıkta kalan bölgeler için uygun diğer KKD kullanılmalıdır; tam vücut tulumu değildir.",
+    "i": "bt15",
+    "x": 323,
+    "l": "https://www.betais.com.tr/onlukler/dupont-tychem-6000-f-kimyasal-koruyucu-onluk/"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Kısmi Vücut Kimyasal Koruyucu Önlük (PB 6-B)",
+    "s": "EN 13034 – Tip PB[6-B] / EN 14126",
+    "a": "Sınırlı sıvı sıçramaları ve bulaşıcı etkenlere karşı ön tarafta ek bariyer sağlar. Uygun diğer koruyucu giysilerle kullanılmalıdır; sıvı jetine veya tam vücut korumasına yönelik değildir.",
+    "i": "bt16",
+    "x": 324,
+    "l": "https://www.betais.com.tr/onlukler/dupont-tyvek-500-kimyasal-koruyucu-onluk-108-cm-tip-pb-6b/"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Yüksek Görünürlüklü Kimyasal Koruyucu Tulum",
+    "s": "EN ISO 20471 Sınıf 3 / EN ISO 13982-1 Tip 5-B / EN 13034 Tip 6-B / EN 14126 / EN 1073-2 / EN 1149-5",
+    "a": "Araç trafiği ve düşük görüşle birlikte tehlikeli partikül, sınırlı kimyasal sıçrama veya biyolojik riskin bulunduğu çalışmalarda kullanılır. Kimyasal uyumluluk değerlendirilmelidir; iyonlaştırıcı radyasyona, sıvı jetlerine veya aleve karşı koruma sağlamaz.",
+    "i": "bt17",
+    "x": 325,
+    "l": "https://www.betais.com.tr/tulumlar/dupont-tyvek-500-hv-yuksek-gorunurluklu-kimyasal-koruyucu-tulum-en-iso-20471-sinif-3/"
+  },
+  {
+    "t": "İş Elbisesi",
+    "k": "Kimyasal, Isı ve Elektrik Arkı Koruyucu Tulum",
+    "s": "EN 14605 Tip 3/4 / EN 13034 Tip 6 / EN ISO 11612 / EN ISO 14116 / IEC 61482-2 APC 1 / EN 1149-5",
+    "a": "Kimyasal sıçrama ile ısı, alev veya elektrik arkı kaynaklı ısıl risklerin birlikte bulunduğu işlerde uygun tamamlayıcı KKD ve üretici tarafından belirtilen giysi kombinasyonuyla kullanılır. Kimyasal geçirgenlik, ark enerjisi ve katman uyumluluğu değerlendirilmelidir; elektrik çarpmasına karşı yalıtım sağlamaz.",
+    "i": "bt18",
+    "x": 326,
+    "l": "https://www.betais.com.tr/tulumlar/dupont-tychem-thermopro-kimyasal-ve-alev-direncli-koruyucu-tulum-tip-3--en-iso-11612/"
   }
 ]
